@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-29",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "language": "Python",
+      "stars": 28518,
+      "gained_today": 1219,
+      "description": "A bundle of Claude Code skills for bug hunting and external red-team work.",
+      "analysis": "Claude-BugHunter is a self-contained skill bundle (85 skills, 16 slash commands) that turns Claude Code into a guided bug bounty assistant, covering six phases from recon through validated report. It draws patterns from disclosed HackerOne reports and targets web apps, APIs, and internet-facing enterprise systems — explicitly excluding internal C2 and post-exploitation work. Trending today as AI-augmented security research goes mainstream and the HackerOne community discovers an open, well-documented toolkit. It fits bug bounty hunters and red teamers who already use Claude Code and want structured, scope-bounded workflows instead of ad-hoc prompts.",
+      "llm_api": "required",
+      "llm_api_note": "Runs inside Claude Code or compatible agent (Codex, OpenCode); no standalone use.",
+      "topics": ["Security & Privacy", "Agent Skills & Plugins"]
+    },
+    {
+      "rank": 2,
+      "owner": "obra",
+      "repo": "superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "primary_language": "Shell",
+      "language": "Shell",
+      "stars": 329854,
+      "gained_today": 825,
+      "description": "An agentic skills framework and software development methodology.",
+      "analysis": "Superpowers is an open-source skills framework that gives AI coding agents a complete software development methodology — from brainstorming and implementation planning through TDD, code review, and branch finishing. Skills compose and trigger automatically based on context, and the framework supports Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot CLI, and several others. At 329k stars it's the dominant agent-skills project, and today's gain likely reflects a fresh release or wave of adoption from developers newly onboarding to agent-driven workflows. Any team using an AI coding agent daily and wanting repeatable, structured processes will find it immediately useful.",
+      "llm_api": "required",
+      "llm_api_note": "Requires a supported coding agent (Claude Code, Cursor, Codex, Gemini CLI, etc.).",
+      "topics": ["Agent Skills & Plugins", "Developer Tools"]
+    },
+    {
+      "rank": 3,
+      "owner": "HKUDS",
+      "repo": "CLI-Anything",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "language": "Python",
+      "stars": 68142,
+      "gained_today": 617,
+      "description": "Aims to make existing software usable by AI agents through command-line interfaces.",
+      "analysis": "CLI-Anything tackles a core bottleneck in agentic workflows: most powerful software (Blender, GIMP, LibreOffice, OBS Studio, Godot) has no structured API for agents to call. The project ships 40+ ready-made CLI harnesses installable via `pip install cli-anything-hub`, plus a generator skill that builds new harnesses through a 7-phase pipeline. Trending as the agent ecosystem matures and developers realize GUI-only tools are the last mile. Best suited for AI agent builders, researchers automating creative or scientific pipelines, and teams integrating legacy desktop software into automated workflows.",
+      "llm_api": "required",
+      "llm_api_note": "Generator runs inside a coding agent; published CLI harnesses work standalone.",
+      "topics": ["AI Agents", "Developer Tools", "MCP & Integrations"]
+    },
+    {
+      "rank": 4,
+      "owner": "jingyaogong",
+      "repo": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "language": "Python",
+      "stars": 72956,
+      "gained_today": 355,
+      "description": "A project for training a 64M-parameter language model from scratch in about two hours.",
+      "analysis": "MiniMind lets anyone train a compact 64M-parameter language model from scratch on consumer hardware in roughly two hours, exposing the full pipeline — tokenizer, pre-training, SFT, RLHF, and inference — in clean, minimal Python. It's designed as a learning resource: every component is readable and self-contained with no heavy framework dependency. Trending on organic interest as LLM education continues to grow; the low compute barrier makes it accessible to students who can't afford cloud GPU bills. Ideal for ML students, researchers wanting to understand LLM internals deeply, and engineers prototyping custom small-model architectures.",
+      "llm_api": "none",
+      "topics": ["Education", "Science & ML"]
+    },
+    {
+      "rank": 5,
+      "owner": "cursor",
+      "repo": "plugins",
+      "url": "https://github.com/cursor/plugins",
+      "language": "TypeScript",
+      "stars": 20370,
+      "gained_today": 177,
+      "description": "Cursor's plugin specification along with official plugins.",
+      "analysis": "This is Cursor's official plugin specification and reference implementations, defining the TypeScript API surface for extending the AI-first IDE with custom panels, commands, and integrations. It ships alongside official first-party plugins as working examples of the spec. Trending as Cursor's large and growing user base eagerly explores what's now buildable — a first-party extension system is a significant platform milestone. Relevant to Cursor power users who want custom tooling, and to developers who want to publish extensions for Cursor's ecosystem.",
+      "llm_api": "optional",
+      "llm_api_note": "Spec itself needs no LLM key; individual plugins may call model APIs optionally.",
+      "topics": ["Developer Tools", "Agent Skills & Plugins"]
+    }
+  ]
+}
