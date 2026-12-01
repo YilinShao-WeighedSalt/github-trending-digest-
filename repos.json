@@ -66,7 +66,8 @@
     "2026-11-23",
     "2026-11-25",
     "2026-11-27",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-12-01"
   ],
   "repos": [
     {
@@ -1808,22 +1809,28 @@
           "rank": 5,
           "stars": 20370,
           "gained": 177
+        },
+        {
+          "date": "2026-12-01",
+          "rank": 5,
+          "stars": 20841,
+          "gained": 231
         }
       ],
       "language": "TypeScript",
       "lang_color": "#3178c6",
-      "description": "Cursor's plugin specification along with official plugins.",
-      "analysis": "This is Cursor's official plugin specification and reference implementations, defining the TypeScript API surface for extending the AI-first IDE with custom panels, commands, and integrations. It ships alongside official first-party plugins as working examples of the spec. Trending as Cursor's large and growing user base eagerly explores what's now buildable — a first-party extension system is a significant platform milestone. Relevant to Cursor power users who want custom tooling, and to developers who want to publish extensions for Cursor's ecosystem.",
-      "llm_api": "optional",
-      "llm_api_note": "Spec itself needs no LLM key; individual plugins may call model APIs optionally.",
+      "description": "The official Cursor plugin specification and a growing registry of official and community plugins.",
+      "analysis": "cursor/plugins is the first-party plugin marketplace for Cursor, defining how agents connect to external services and developer workflows via manifest-based skills and MCP server definitions. It ships connectors for GitHub, Gmail, Google Workspace, Salesforce, Playwright, and many more, alongside agent-workflow skills like PR review and orchestration loops. It trended today as Cursor's growing user base discovered the official plugin catalog following recent product announcements. Teams using Cursor as their primary coding environment will find ready-made integrations that eliminate manual MCP setup, while developers can use the scaffolder and spec to publish their own plugins.",
+      "llm_api": "required",
+      "llm_api_note": "Cursor-only — requires an active Cursor subscription",
       "topics": [
-        "Developer Tools",
-        "Agent Skills & Plugins"
+        "Agent Skills & Plugins",
+        "MCP & Integrations"
       ],
       "first_seen": "2026-08-15",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "best_rank": 5,
-      "latest_stars": 20370,
+      "latest_stars": 20841,
       "max_gained": 408
     },
     {
@@ -2828,21 +2835,27 @@
           "rank": 4,
           "stars": 72956,
           "gained": 355
+        },
+        {
+          "date": "2026-12-01",
+          "rank": 4,
+          "stars": 74260,
+          "gained": 696
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "A project for training a 64M-parameter language model from scratch in about two hours.",
-      "analysis": "MiniMind lets anyone train a compact 64M-parameter language model from scratch on consumer hardware in roughly two hours, exposing the full pipeline — tokenizer, pre-training, SFT, RLHF, and inference — in clean, minimal Python. It's designed as a learning resource: every component is readable and self-contained with no heavy framework dependency. Trending on organic interest as LLM education continues to grow; the low compute barrier makes it accessible to students who can't afford cloud GPU bills. Ideal for ML students, researchers wanting to understand LLM internals deeply, and engineers prototyping custom small-model architectures.",
+      "description": "A project for training a 64M-parameter language model from scratch in about two hours on a single GPU.",
+      "analysis": "MiniMind is a fully self-contained educational LLM project that walks through pretraining, SFT, LoRA, DPO, PPO, and GRPO from first principles in native PyTorch — no high-level frameworks required. It is trending today because demand for LLM internals education continues to grow as models become central to software development, and the two-hour-on-a-3090 promise lowers the barrier for experimentation to hobbyist hardware. ML students, practitioners who want a reference implementation they can actually read, and researchers exploring novel training recipes on small models are the target audience. Everything runs locally with no hosted API dependency.",
       "llm_api": "none",
       "topics": [
         "Education",
         "Science & ML"
       ],
       "first_seen": "2026-09-01",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "best_rank": 4,
-      "latest_stars": 72956,
+      "latest_stars": 74260,
       "max_gained": 1005
     },
     {
@@ -3214,22 +3227,28 @@
           "rank": 2,
           "stars": 329854,
           "gained": 825
+        },
+        {
+          "date": "2026-12-01",
+          "rank": 2,
+          "stars": 330532,
+          "gained": 1020
         }
       ],
       "language": "Shell",
       "lang_color": "#89e051",
-      "description": "An agentic skills framework and software development methodology.",
-      "analysis": "Superpowers is an open-source skills framework that gives AI coding agents a complete software development methodology — from brainstorming and implementation planning through TDD, code review, and branch finishing. Skills compose and trigger automatically based on context, and the framework supports Claude Code, Cursor, Codex, Gemini CLI, GitHub Copilot CLI, and several others. At 329k stars it's the dominant agent-skills project, and today's gain likely reflects a fresh release or wave of adoption from developers newly onboarding to agent-driven workflows. Any team using an AI coding agent daily and wanting repeatable, structured processes will find it immediately useful.",
+      "description": "A framework of agentic skills and a software development methodology for coding agents.",
+      "analysis": "Superpowers installs a structured workflow on top of any coding agent — Claude Code, Codex, Cursor, or Gemini CLI — enforcing a brainstorm-then-spec-then-TDD cycle so agents do not jump straight to implementation. The project's massive star count and continued daily gains reflect persistent developer frustration with agents that produce code before fully understanding requirements. It is ideal for teams using AI coding assistants in production who need reproducible, reviewable outputs rather than fast-but-fragile ones. The skills trigger automatically based on the task described, requiring no manual invocation.",
       "llm_api": "required",
-      "llm_api_note": "Requires a supported coding agent (Claude Code, Cursor, Codex, Gemini CLI, etc.).",
+      "llm_api_note": "Agent skill pack — requires Claude Code, Codex, Cursor, or similar agent",
       "topics": [
         "Agent Skills & Plugins",
         "Developer Tools"
       ],
       "first_seen": "2026-09-09",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "best_rank": 2,
-      "latest_stars": 329854,
+      "latest_stars": 330532,
       "max_gained": 2029
     },
     {
@@ -4689,23 +4708,28 @@
           "rank": 3,
           "stars": 68142,
           "gained": 617
+        },
+        {
+          "date": "2026-12-01",
+          "rank": 3,
+          "stars": 69400,
+          "gained": 617
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "Aims to make existing software usable by AI agents through command-line interfaces.",
-      "analysis": "CLI-Anything tackles a core bottleneck in agentic workflows: most powerful software (Blender, GIMP, LibreOffice, OBS Studio, Godot) has no structured API for agents to call. The project ships 40+ ready-made CLI harnesses installable via `pip install cli-anything-hub`, plus a generator skill that builds new harnesses through a 7-phase pipeline. Trending as the agent ecosystem matures and developers realize GUI-only tools are the last mile. Best suited for AI agent builders, researchers automating creative or scientific pipelines, and teams integrating legacy desktop software into automated workflows.",
-      "llm_api": "required",
-      "llm_api_note": "Generator runs inside a coding agent; published CLI harnesses work standalone.",
+      "description": "Aims to make any software usable by AI agents through a structured command-line interface with JSON output.",
+      "analysis": "CLI-Anything auto-generates a structured CLI wrapper for arbitrary applications — GIMP, Blender, LibreOffice, and others — producing JSON-native output that AI agents can parse reliably instead of screenshotting GUIs. The project is trending as the agent ecosystem matures past simple file and web tasks toward controlling existing professional software. Developers building autonomous agent workflows and Cursor or Claude Code users who want to integrate desktop tools without custom API work are the primary audience. A community CLI-Hub registry means common wrappers can be installed with a single pip command.",
+      "llm_api": "optional",
+      "llm_api_note": "LLM optional for CLI generation; installed CLIs run standalone",
       "topics": [
         "AI Agents",
-        "Developer Tools",
-        "MCP & Integrations"
+        "Developer Tools"
       ],
       "first_seen": "2026-10-17",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "best_rank": 3,
-      "latest_stars": 68142,
+      "latest_stars": 69400,
       "max_gained": 1094
     },
     {
@@ -5873,22 +5897,28 @@
           "rank": 1,
           "stars": 28518,
           "gained": 1219
+        },
+        {
+          "date": "2026-12-01",
+          "rank": 1,
+          "stars": 31660,
+          "gained": 1590
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "A bundle of Claude Code skills for bug hunting and external red-team work.",
-      "analysis": "Claude-BugHunter is a self-contained skill bundle (85 skills, 16 slash commands) that turns Claude Code into a guided bug bounty assistant, covering six phases from recon through validated report. It draws patterns from disclosed HackerOne reports and targets web apps, APIs, and internet-facing enterprise systems — explicitly excluding internal C2 and post-exploitation work. Trending today as AI-augmented security research goes mainstream and the HackerOne community discovers an open, well-documented toolkit. It fits bug bounty hunters and red teamers who already use Claude Code and want structured, scope-bounded workflows instead of ad-hoc prompts.",
+      "description": "A Claude Code skill bundle for security bug hunting and red-team work, with 85 skills, 16 slash commands, and curated vulnerability patterns.",
+      "analysis": "Claude-BugHunter is a Claude Code plugin that transforms the coding assistant into an external red-team operator, bundling 85 skills and 16 slash commands covering recon, vulnerability detection, and reporting workflows. It trended today riding the wave of Claude Code's expanding plugin ecosystem and growing mainstream interest in AI-assisted bug bounty work. It is squarely aimed at bug bounty hunters and web application pentesters who want Claude Code to reason about attack surfaces rather than just write code. It explicitly excludes post-exploitation and internal AD paths, keeping the scope to authorized external testing.",
       "llm_api": "required",
-      "llm_api_note": "Runs inside Claude Code or compatible agent (Codex, OpenCode); no standalone use.",
+      "llm_api_note": "Claude Code plugin — requires active Claude subscription",
       "topics": [
         "Security & Privacy",
         "Agent Skills & Plugins"
       ],
       "first_seen": "2026-11-17",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "best_rank": 1,
-      "latest_stars": 28518,
+      "latest_stars": 31660,
       "max_gained": 2037
     },
     {
