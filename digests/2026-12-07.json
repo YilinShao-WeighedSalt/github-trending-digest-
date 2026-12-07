@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-07",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "RinDig",
+      "repo": "icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "language": "Python",
+      "stars": 8683,
+      "gained_today": 1292,
+      "description": "An agent skill that turns a process, idea, or problem into an ICM workspace, or restructures an existing folder into one.",
+      "analysis": "icm-architect is a vendor-neutral agent skill that converts a process description or an existing folder structure into an ICM (Interpretable Context Methodology) workspace, where numbered directories and plain markdown files replace orchestration code as the driver of multi-step agent work. It trended on strong organic interest in lightweight agent architectures that keep workflows inspectable without custom framework code. The tool works with Codex, Claude Code, Cursor, Gemini CLI, and GitHub Copilot, making it broadly useful to developers who want reproducible, structured agent pipelines without maintaining a bespoke orchestrator.",
+      "llm_api": "required",
+      "llm_api_note": "Agent skill — requires a compatible agent host (Claude Code, Codex, Cursor, etc.)",
+      "topics": ["Agent Skills & Plugins", "AI Agents"]
+    },
+    {
+      "rank": 2,
+      "owner": "Niko1221",
+      "repo": "Strata",
+      "url": "https://github.com/Niko1221/Strata",
+      "language": "C++",
+      "stars": 56110,
+      "gained_today": 2847,
+      "description": "Runs large AI models on consumer hardware with one-click installs on Windows, Linux, and Mac.",
+      "analysis": "Strata is a free, open-source desktop and terminal app that auto-detects your GPU or Apple Silicon chip and downloads a matching inference engine so large language models run locally without an account or cloud subscription. It trended because of its unusually broad hardware support — NVIDIA RTX 20–50, several AMD Radeon lines, Intel Arc on Linux, and Apple M1+ — combined with built-in `strata connect` that wires the local model to coding agents like Claude Code and Codex CLI via compatible APIs. Privacy-conscious developers and owners of mid-range consumer GPUs who want to point coding agents at a local model rather than a hosted API will get the most out of it.",
+      "llm_api": "optional",
+      "llm_api_note": "Local-first; also exposes OpenAI/Anthropic-compatible API for coding agents",
+      "topics": ["LLM Infrastructure", "Developer Tools"]
+    },
+    {
+      "rank": 3,
+      "owner": "bitcoin",
+      "repo": "bitcoin",
+      "url": "https://github.com/bitcoin/bitcoin",
+      "language": "C++",
+      "stars": 92042,
+      "gained_today": 573,
+      "description": "Bitcoin Core integration/staging tree.",
+      "analysis": "Bitcoin Core is the reference implementation of the Bitcoin protocol, providing the full-node software that validates transactions, maintains the blockchain, and enforces consensus rules for the global Bitcoin network. It trends periodically in response to market price movements, protocol upgrade discussions, or new release candidates; today's gain reflects a combination of renewed market attention and ongoing community development activity. Blockchain developers, infrastructure operators running full nodes, and researchers studying Bitcoin's consensus layer are the primary users of this codebase.",
+      "llm_api": "none",
+      "topics": ["Finance & Trading", "Systems & Libraries"]
+    },
+    {
+      "rank": 4,
+      "owner": "thesysdev",
+      "repo": "openui",
+      "url": "https://github.com/thesysdev/openui",
+      "language": "TypeScript",
+      "stars": 20514,
+      "gained_today": 1306,
+      "description": "An open standard for generative UI.",
+      "analysis": "OpenUI is a framework-agnostic generative UI system where developers register a component library, generate a system prompt from it, and an LLM streams structured OpenUI Lang tokens that render as live, interactive components in React, Vue, Svelte, Angular, SwiftUI, Jetpack Compose, Slack, Teams, and other chat platforms. It trended because it directly solves the unstructured-output problem in AI apps — constraining model output to known components — while using up to 67% fewer tokens than JSON, lowering latency and cost. AI application developers building copilots, chat-driven interfaces, or agent UIs across web, mobile, and enterprise messaging platforms are the core audience.",
+      "llm_api": "required",
+      "llm_api_note": "Requires an LLM to generate OpenUI Lang output; any OpenAI-compatible model works",
+      "topics": ["AI Agents", "Developer Tools"]
+    },
+    {
+      "rank": 5,
+      "owner": "Infisical",
+      "repo": "infisical",
+      "url": "https://github.com/Infisical/infisical",
+      "language": "TypeScript",
+      "stars": 33042,
+      "gained_today": 582,
+      "description": "An open-source platform for securing secrets, certificates, access, and AI agents.",
+      "analysis": "Infisical is an open-source secrets management platform that centralizes environment variables, API keys, and PKI certificates across cloud, Kubernetes, and CI/CD environments, with recent additions specifically targeting AI agent credential management. It trended as concern grows over credential exposure in multi-agent and agentic AI workflows, where dozens of service-to-service API keys must be rotated, scoped, and audited. DevOps teams, platform engineers, and AI developers who need a self-hostable, SOC 2-compliant alternative to HashiCorp Vault or cloud-native secret managers will find it most applicable.",
+      "llm_api": "none",
+      "topics": ["Security & Privacy", "Developer Tools"]
+    }
+  ]
+}
