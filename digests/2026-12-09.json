@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-09",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "language": "Rust",
+      "stars": 14710,
+      "gained_today": 1585,
+      "description": "Inference engine that spreads models across GPU, RAM, and SSD so they run on everyday Macs and PCs.",
+      "analysis": "Magnitude is an open-source inference engine that runs large AI models on consumer hardware by intelligently distributing weights across GPU VRAM, system RAM, and SSD. It exploits the sparse activation patterns of modern mixture-of-experts models—only a small slice fires per token—so it pre-fetches exactly the layers needed into fast memory, dramatically reducing bottlenecks. It trended today likely due to a polished release and the surging demand for running large open-weight models locally without cloud costs. Developers, hobbyists, and AI agent builders who want private, offline inference on their Mac or PC are the core audience.",
+      "llm_api": "none",
+      "topics": ["LLM Infrastructure", "Systems & Libraries"]
+    },
+    {
+      "rank": 2,
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars": 9887,
+      "gained_today": 602,
+      "description": "Autonomous hacking agent for red teams.",
+      "analysis": "Decepticon is an autonomous red-team agent that orchestrates 16 specialized sub-agents to execute complete attack chains—from reconnaissance through lateral movement and C2—inside an isolated Kali Linux sandbox. It scored 102 of 104 on XBOW security benchmarks and can function as an MCP server for Claude Code or Codex, extending AI coding agents with offensive capabilities. It likely trended due to its impressive benchmark numbers and the rapid growth of LLM-powered security tooling. Red teamers, penetration testers, and security researchers with explicitly authorized engagement targets are the intended audience.",
+      "llm_api": "required",
+      "llm_api_note": "BYO key (Anthropic/OpenAI/Gemini/…); local Ollama also works",
+      "topics": ["Security & Privacy", "AI Agents"]
+    },
+    {
+      "rank": 3,
+      "owner": "unslothai",
+      "repo": "unsloth",
+      "url": "https://github.com/unslothai/unsloth",
+      "language": "Python",
+      "stars": 82843,
+      "gained_today": 344,
+      "description": "Local UI for running and training LLMs and diffusion models, with support for GGUF, MLX, FLUX, and more.",
+      "analysis": "Unsloth is a local-first desktop platform for running and fine-tuning LLMs and diffusion models entirely on your own hardware, with broad format support including GGUF, MLX, and FLUX architectures. It consolidates the full lifecycle—downloading, running, and fine-tuning models—into a single interface with no cloud service or API key required. With over 82k stars it continues steady growth as users seek offline alternatives to hosted providers. ML engineers, AI researchers, and hobbyists who want to fine-tune open-weight models on consumer hardware with minimal setup are the primary audience.",
+      "llm_api": "none",
+      "topics": ["LLM Infrastructure", "Science & ML"]
+    },
+    {
+      "rank": 4,
+      "owner": "hindsightai",
+      "repo": "hindsight",
+      "url": "https://github.com/hindsightai/hindsight",
+      "language": "Python",
+      "stars": 68320,
+      "gained_today": 1563,
+      "description": "Agent memory system that learns over time.",
+      "analysis": "Hindsight is open-source memory middleware for AI agents, exposing three operations—retain, recall, and reflect—to give agents structured long-term memory that evolves across sessions instead of simply logging raw conversation history. It runs as a standalone server with Python, Node.js, Go, and CLI clients plus an MCP endpoint, and supports 25+ model providers including local options like Ollama. The project likely spiked today because persistent, evolving agent memory is a critical missing piece as teams move agents to production. It fits developers building chatbots, autonomous agents, or coding assistants that need to accumulate and reason over context across many sessions.",
+      "llm_api": "optional",
+      "llm_api_note": "Needs LLM for retain/reflect; local Ollama fully supported",
+      "topics": ["RAG & Memory", "AI Agents"]
+    },
+    {
+      "rank": 5,
+      "owner": "ruvnet",
+      "repo": "ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "language": "TypeScript",
+      "stars": 83783,
+      "gained_today": 470,
+      "description": "Agent harness for deploying multi-agent swarms and autonomous workflows, with adaptive memory, federation, and vector RAG integration.",
+      "analysis": "Ruflo is a meta-harness that layers multi-agent swarms, persistent HNSW-indexed vector memory, background workers, and a cross-team federation protocol on top of Claude Code and Codex without replacing them. A single `npx ruflo@latest init` wires up 100+ specialized agents, an MCP server, and a Mission Control dashboard into an existing project, dramatically lowering the barrier to coordinated agent teams. It likely trended because it makes sophisticated multi-agent workflows available to any Claude Code or Codex user with zero custom orchestration code. It suits teams automating complex engineering workflows—multi-step review, test generation, documentation—who want pre-built orchestration rather than building it themselves.",
+      "llm_api": "required",
+      "llm_api_note": "Claude Code or Codex required; GPT/Gemini/Ollama also supported",
+      "topics": ["AI Agents", "MCP & Integrations"]
+    }
+  ]
+}
