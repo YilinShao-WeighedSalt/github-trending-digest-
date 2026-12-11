@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-11",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "mksglu",
+      "repo": "context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "language": "JavaScript",
+      "stars": 36735,
+      "gained_today": 469,
+      "description": "A local plugin that keeps tool output out of coding agents' context windows, using a sandbox and SQLite FTS5 search.",
+      "analysis": "context-mode is a local plugin for coding agents that solves the \"context stuffing\" problem: instead of dumping verbose tool and shell output directly into the LLM's context window, it stores results in a local SQLite database with FTS5 full-text search and surfaces only relevant excerpts on demand. This keeps the active context lean and focused, reducing token waste and preventing the agent from losing track of earlier instructions. It trended today because context-window bloat is one of the most complained-about pain points in long-running agentic coding sessions. Developers who run Claude Code, Cursor, or Codex on large codebases will find it immediately useful.",
+      "llm_api": "required",
+      "llm_api_note": "Plugin for coding agents — requires a Claude Code, Codex, or Cursor host.",
+      "topics": ["Agent Skills & Plugins", "RAG & Memory"]
+    },
+    {
+      "rank": 2,
+      "owner": "cloudflare",
+      "repo": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "language": "JavaScript",
+      "stars": 85138,
+      "gained_today": 453,
+      "description": "A coding-agent skill for multi-phase security audits that produces independently verified, machine-readable findings.",
+      "analysis": "Cloudflare's security-audit-skill adds a structured, multi-phase security review workflow to any compatible coding agent. Each phase produces independently verified, machine-readable findings that can feed directly into CI pipelines or ticketing systems, eliminating the subjective inconsistency of ad-hoc LLM security prompts. Cloudflare's brand lends immediate credibility to the methodology, which likely triggered the spike in stars. It fits DevSecOps teams who already use coding agents (Claude Code, Cursor, Codex) and want repeatable, auditable security coverage without bespoke tooling.",
+      "llm_api": "required",
+      "llm_api_note": "Skill for coding agents — requires a compatible agent host (e.g. Claude Code).",
+      "topics": ["Agent Skills & Plugins", "Security & Privacy"]
+    },
+    {
+      "rank": 3,
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "language": "Python",
+      "stars": 22995,
+      "gained_today": 1555,
+      "description": "A platform for AI agents that work inside chat apps, with workflow orchestration, a plugin system, and bots for many messaging services.",
+      "analysis": "LangBot is an open-source platform for deploying AI agents directly inside popular messaging services — Discord, Slack, Telegram, WeChat, and more — without writing per-platform integration code. It includes workflow orchestration, a plugin system, and hooks that let you chain multi-step automations triggered by chat events. The 1,555 stars gained today suggest a viral moment, possibly driven by a new integration or a popular post showcasing a demo. It suits teams who want persistent AI assistants embedded where they already communicate, rather than switching to a separate chat interface.",
+      "llm_api": "required",
+      "llm_api_note": "AI agent platform — needs an LLM API key (OpenAI, Anthropic, etc.) configured.",
+      "topics": ["AI Agents", "MCP & Integrations"]
+    },
+    {
+      "rank": 4,
+      "owner": "koala73",
+      "repo": "worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "language": "TypeScript",
+      "stars": 92905,
+      "gained_today": 673,
+      "description": "A real-time global intelligence dashboard with a REST API and MCP server, covering geopolitics, conflicts, shipping, markets, and country risk.",
+      "analysis": "worldmonitor aggregates live data streams across geopolitics, armed conflicts, shipping lanes, financial markets, and country risk scores into a single self-hosted dashboard. Beyond the UI, it exposes a REST API and an MCP server, making the same data accessible to any LLM agent or automation pipeline that can speak MCP. It has the highest total star count in this list, reflecting sustained organic interest in real-time situational awareness tooling. Risk analysts, journalists, researchers, and developers building LLM pipelines that need live global-context data are the core audience.",
+      "llm_api": "optional",
+      "llm_api_note": "Dashboard runs standalone; MCP server exposes data to agents with no LLM required.",
+      "topics": ["MCP & Integrations", "Productivity & Research"]
+    },
+    {
+      "rank": 5,
+      "owner": "KKKKhazix",
+      "repo": "khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "language": "Python",
+      "stars": 23444,
+      "gained_today": 175,
+      "description": "A collection of AI skills for Claude Code, Codex, and 40+ other agents.",
+      "analysis": "khazix-skills is a large, community-maintained library of pre-built skills covering code review, test generation, documentation, refactoring, debugging, and more, compatible with Claude Code, Codex, Cursor, and over 40 other coding agents. Rather than authoring skills from scratch, teams can install and adapt these ready-made workflows, lowering the barrier to agent-augmented development. It trended on organic interest as more developers standardize around skill-based agent workflows. Any developer using a major coding agent who wants battle-tested automation without reinventing common prompts will find it valuable.",
+      "llm_api": "required",
+      "llm_api_note": "Skills require a compatible coding agent host (Claude Code, Codex, Cursor, etc.).",
+      "topics": ["Agent Skills & Plugins", "Developer Tools"]
+    }
+  ]
+}

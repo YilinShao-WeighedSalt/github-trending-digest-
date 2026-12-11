@@ -70,7 +70,8 @@
     "2026-12-01",
     "2026-12-03",
     "2026-12-07",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-11"
   ],
   "repos": [
     {
@@ -918,21 +919,28 @@
           "rank": 2,
           "stars": 74706,
           "gained": 12085
+        },
+        {
+          "date": "2026-12-11",
+          "rank": 4,
+          "stars": 92905,
+          "gained": 673
         }
       ],
       "language": "TypeScript",
       "lang_color": "#3178c6",
-      "description": "Real-time global intelligence dashboard aggregating AI-curated news and geopolitical monitoring",
-      "analysis": "WorldMonitor is a TypeScript dashboard that aggregates global news via AI, tracking geopolitical developments and infrastructure status in real time. It likely trended amid heightened global interest in rapid geopolitical shifts, offering a single-pane view that journalists, analysts, and policy researchers find hard to replicate with raw feeds. Teams and individuals who need structured situational awareness—newsrooms, think tanks, or ops-heavy organizations—are its natural audience.",
+      "description": "A real-time global intelligence dashboard with a REST API and MCP server, covering geopolitics, conflicts, shipping, markets, and country risk.",
+      "analysis": "worldmonitor aggregates live data streams across geopolitics, armed conflicts, shipping lanes, financial markets, and country risk scores into a single self-hosted dashboard. Beyond the UI, it exposes a REST API and an MCP server, making the same data accessible to any LLM agent or automation pipeline that can speak MCP. It has the highest total star count in this list, reflecting sustained organic interest in real-time situational awareness tooling. Risk analysts, journalists, researchers, and developers building LLM pipelines that need live global-context data are the core audience.",
       "llm_api": "optional",
-      "llm_api_note": "Runs fully with local Ollama; Groq/OpenRouter optional",
+      "llm_api_note": "Dashboard runs standalone; MCP server exposes data to agents with no LLM required.",
       "topics": [
+        "MCP & Integrations",
         "Productivity & Research"
       ],
       "first_seen": "2026-07-26",
-      "last_seen": "2026-07-26",
+      "last_seen": "2026-12-11",
       "best_rank": 2,
-      "latest_stars": 74706,
+      "latest_stars": 92905,
       "max_gained": 12085
     },
     {
@@ -3084,22 +3092,28 @@
           "rank": 4,
           "stars": 28153,
           "gained": 978
+        },
+        {
+          "date": "2026-12-11",
+          "rank": 1,
+          "stars": 36735,
+          "gained": 469
         }
       ],
-      "language": "TypeScript",
-      "lang_color": "#3178c6",
-      "description": "A tool that optimizes context windows for AI coding agents by sandboxing tool output and persisting session memory.",
-      "analysis": "Context Mode is an MCP server and plugin that tackles context-window exhaustion in AI coding agents: it sandboxes raw MCP tool output (claiming a 98% reduction from 315 KB to 5.4 KB per call) and logs file edits, git operations, tasks, and decisions in SQLite with BM25 full-text search, so the agent can reconstruct state after context compaction. Trending because long multi-file sessions in Claude Code and Cursor regularly hit context limits, losing task continuity — a real pain point with a practical engineering fix. Supports 17 platforms including Claude Code, Cursor, VS Code Copilot, and Codex CLI; power users running complex agentic workflows are the primary audience.",
+      "language": "JavaScript",
+      "lang_color": "#f1e05a",
+      "description": "A local plugin that keeps tool output out of coding agents' context windows, using a sandbox and SQLite FTS5 search.",
+      "analysis": "context-mode is a local plugin for coding agents that solves the \"context stuffing\" problem: instead of dumping verbose tool and shell output directly into the LLM's context window, it stores results in a local SQLite database with FTS5 full-text search and surfaces only relevant excerpts on demand. This keeps the active context lean and focused, reducing token waste and preventing the agent from losing track of earlier instructions. It trended today because context-window bloat is one of the most complained-about pain points in long-running agentic coding sessions. Developers who run Claude Code, Cursor, or Codex on large codebases will find it immediately useful.",
       "llm_api": "required",
-      "llm_api_note": "MCP server — pair with any MCP-capable agent client",
+      "llm_api_note": "Plugin for coding agents — requires a Claude Code, Codex, or Cursor host.",
       "topics": [
-        "MCP & Integrations",
-        "LLM Infrastructure"
+        "Agent Skills & Plugins",
+        "RAG & Memory"
       ],
       "first_seen": "2026-09-07",
-      "last_seen": "2026-10-13",
-      "best_rank": 3,
-      "latest_stars": 28153,
+      "last_seen": "2026-12-11",
+      "best_rank": 1,
+      "latest_stars": 36735,
       "max_gained": 978
     },
     {
@@ -3704,22 +3718,28 @@
           "rank": 1,
           "stars": 65567,
           "gained": 2088
+        },
+        {
+          "date": "2026-12-11",
+          "rank": 2,
+          "stars": 85138,
+          "gained": 453
         }
       ],
       "language": "JavaScript",
       "lang_color": "#f1e05a",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "analysis": "Cloudflare's security-audit-skill turns any capable coding agent into a structured security auditor by running six phases—recon, attack-class hunting via isolated sub-agents, adversarial validation, structured output to findings.json, re-verification, and final report generation. Each finding must survive an adversarial disproof attempt before being marked confirmed, dramatically reducing false positives compared to naive LLM audits. It trended today because Cloudflare's brand carries weight in security, and the agent-driven security audit space is heating up as coding agents become mainstream. Security engineers, developers, and pen-testers working in agent environments (Claude Code, Codex, etc.) will get the most value.",
+      "description": "A coding-agent skill for multi-phase security audits that produces independently verified, machine-readable findings.",
+      "analysis": "Cloudflare's security-audit-skill adds a structured, multi-phase security review workflow to any compatible coding agent. Each phase produces independently verified, machine-readable findings that can feed directly into CI pipelines or ticketing systems, eliminating the subjective inconsistency of ad-hoc LLM security prompts. Cloudflare's brand lends immediate credibility to the methodology, which likely triggered the spike in stars. It fits DevSecOps teams who already use coding agents (Claude Code, Cursor, Codex) and want repeatable, auditable security coverage without bespoke tooling.",
       "llm_api": "required",
-      "llm_api_note": "Skill for coding agents (Claude Code, Codex, etc.); LLM access comes from the host agent",
+      "llm_api_note": "Skill for coding agents — requires a compatible agent host (e.g. Claude Code).",
       "topics": [
-        "Security & Privacy",
-        "Agent Skills & Plugins"
+        "Agent Skills & Plugins",
+        "Security & Privacy"
       ],
       "first_seen": "2026-09-17",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-11",
       "best_rank": 1,
-      "latest_stars": 65567,
+      "latest_stars": 85138,
       "max_gained": 3606
     },
     {
@@ -6215,6 +6235,62 @@
       "best_rank": 4,
       "latest_stars": 68320,
       "max_gained": 1563
+    },
+    {
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "url": "https://github.com/langbot-app/LangBot",
+      "appearances": [
+        {
+          "date": "2026-12-11",
+          "rank": 3,
+          "stars": 22995,
+          "gained": 1555
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "A platform for AI agents that work inside chat apps, with workflow orchestration, a plugin system, and bots for many messaging services.",
+      "analysis": "LangBot is an open-source platform for deploying AI agents directly inside popular messaging services — Discord, Slack, Telegram, WeChat, and more — without writing per-platform integration code. It includes workflow orchestration, a plugin system, and hooks that let you chain multi-step automations triggered by chat events. The 1,555 stars gained today suggest a viral moment, possibly driven by a new integration or a popular post showcasing a demo. It suits teams who want persistent AI assistants embedded where they already communicate, rather than switching to a separate chat interface.",
+      "llm_api": "required",
+      "llm_api_note": "AI agent platform — needs an LLM API key (OpenAI, Anthropic, etc.) configured.",
+      "topics": [
+        "AI Agents",
+        "MCP & Integrations"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "best_rank": 3,
+      "latest_stars": 22995,
+      "max_gained": 1555
+    },
+    {
+      "owner": "KKKKhazix",
+      "repo": "khazix-skills",
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "appearances": [
+        {
+          "date": "2026-12-11",
+          "rank": 5,
+          "stars": 23444,
+          "gained": 175
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "A collection of AI skills for Claude Code, Codex, and 40+ other agents.",
+      "analysis": "khazix-skills is a large, community-maintained library of pre-built skills covering code review, test generation, documentation, refactoring, debugging, and more, compatible with Claude Code, Codex, Cursor, and over 40 other coding agents. Rather than authoring skills from scratch, teams can install and adapt these ready-made workflows, lowering the barrier to agent-augmented development. It trended on organic interest as more developers standardize around skill-based agent workflows. Any developer using a major coding agent who wants battle-tested automation without reinventing common prompts will find it valuable.",
+      "llm_api": "required",
+      "llm_api_note": "Skills require a compatible coding agent host (Claude Code, Codex, Cursor, etc.).",
+      "topics": [
+        "Agent Skills & Plugins",
+        "Developer Tools"
+      ],
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "best_rank": 5,
+      "latest_stars": 23444,
+      "max_gained": 175
     }
   ]
 }
