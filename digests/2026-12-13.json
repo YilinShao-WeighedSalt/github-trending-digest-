@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-13",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "mksglu",
+      "repo": "context-mode",
+      "url": "https://github.com/mksglu/context-mode",
+      "language": "JavaScript",
+      "stars": 38978,
+      "gained_today": 1067,
+      "description": "A free, local plugin that keeps tool output out of a coding agent's context window, using a sandbox and SQLite FTS5 search.",
+      "analysis": "Context Mode is a local plugin for AI coding agents (Claude Code, Codex, Gemini CLI, Copilot, and others) that prevents large tool outputs — test runs, logs, file reads, API responses — from flooding the context window. It runs tasks in a sandboxed subprocess, stores the full output in a local SQLite FTS5 index, and returns only the slice the agent asks for, reporting a median 99.4% reduction in output bytes. It likely trended because context-window management is now one of the sharpest pain points for heavy coding-agent users, and a local, zero-telemetry solution is appealing. Developers who run long test suites, large file reads, or curl-heavy workflows through an AI agent will find the most value here.",
+      "llm_api": "optional",
+      "llm_api_note": "Plugin for existing coding agents; no LLM API of its own (optional paid Gateway separate)",
+      "topics": ["Agent Skills & Plugins", "Developer Tools"]
+    },
+    {
+      "rank": 2,
+      "owner": "DietrichGebert",
+      "repo": "ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "language": "JavaScript",
+      "stars": 211873,
+      "gained_today": 1323,
+      "description": "Makes your AI agent think like the laziest senior dev in the room.",
+      "analysis": "Ponytail is an opinionated prompt-and-skill package for AI coding agents that enforces minimal, correct code by making the agent reuse before it writes, skip unnecessary abstractions, and never drop validation or security. It ships slash commands for multi-round diff review, full-repo audit, ticket-to-PR workflows, and a debt ledger built from inline shortcut comments. Self-reported benchmarks show -53% code, -41% time, and -26% cost. It trended because developers frustrated by over-engineered AI output are actively searching for guardrails, and 211k stars suggests it has been building momentum well before this week. It fits developers working in Claude Code, Codex, Cursor, Copilot, or Gemini CLI on any stack.",
+      "llm_api": "optional",
+      "llm_api_note": "Prompt loaded into your existing agent; no separate API key required",
+      "topics": ["Agent Skills & Plugins", "Developer Tools"]
+    },
+    {
+      "rank": 3,
+      "owner": "cloudflare",
+      "repo": "security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "language": "JavaScript",
+      "stars": 86987,
+      "gained_today": 835,
+      "description": "A coding-agent skill for running multi-phase security audits that produce independently verified, machine-readable findings.",
+      "analysis": "Cloudflare's security-audit-skill turns any coding agent with sub-agent support into a security auditor: it splits a codebase into units, dispatches isolated read-only reviewer agents in parallel, then runs cross-unit and follow-up passes to produce ranked reports, SARIF output, and a reusable baseline for diff reviews in CI. A six-phase 'deep audit' workflow adds candidate validation and sandbox reproduction. It trended because Cloudflare's publisher credibility and the growing appetite for agentic security tooling in CI pipelines created a natural viral moment. AppSec engineers and development teams doing regular high-stakes code review will get the most out of it; it was tested on claude-opus-5-5 and gpt-6.1-sol.",
+      "llm_api": "optional",
+      "llm_api_note": "Needs a coding agent with sub-agent support; no separate key — uses agent's model provider",
+      "topics": ["Agent Skills & Plugins", "Security & Privacy"]
+    },
+    {
+      "rank": 4,
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "language": "TypeScript",
+      "stars": 11542,
+      "gained_today": 1651,
+      "description": "A cross-platform client that aggregates images, videos, audio, novels, and game resources, with search, offline downloads, and privacy controls.",
+      "analysis": "Hentai-Park is a cross-platform adult content aggregation client (Android, iOS, Windows, and self-hosted web) that pulls images, video, ASMR, novels, and games from multiple third-party sites into a single interface. It does not host content itself — it provides a unified front-end with features like offline downloads, CBZ/PDF export, reverse image search, translation, and an app-lock privacy layer. It trended on organic interest from its target audience discovering a polished multi-platform client. Adults seeking a consolidated, privacy-aware interface for content they already browse across separate sites are the intended users; developers can self-host the web variant.",
+      "llm_api": "optional",
+      "llm_api_note": "Core features need no LLM; optional AI tavern-chat feature connects to your chosen service",
+      "topics": ["Video & Media", "Developer Tools"]
+    },
+    {
+      "rank": 5,
+      "owner": "koala73",
+      "repo": "worldmonitor",
+      "url": "https://github.com/koala73/worldmonitor",
+      "language": "TypeScript",
+      "stars": 94117,
+      "gained_today": 606,
+      "description": "An open-source real-time global intelligence dashboard, REST API, and MCP server covering geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "analysis": "World Monitor is a self-hostable global-intelligence platform that aggregates geopolitical events, conflicts, shipping chokepoints, country risk scores, and financial markets into a real-time dashboard with 3D globe and flat WebGL map views. Alongside the web UI it ships a REST API, an MCP server (Streamable HTTP at worldmonitor.app/mcp), SDKs for Python, Ruby, and Go, a Tauri desktop app, and a terminal dashboard. It trended because its MCP server makes it immediately usable as a data source for AI agents, riding the current wave of interest in real-world context for LLM-powered workflows. Analysts, researchers, journalists, and developers building geopolitically-aware AI agents will find the most value here; it runs fully locally via Docker with Ollama for local AI.",
+      "llm_api": "optional",
+      "llm_api_note": "Runs fully without LLM; local Ollama and optional OpenRouter; MCP server available",
+      "topics": ["MCP & Integrations", "Productivity & Research"]
+    }
+  ]
+}

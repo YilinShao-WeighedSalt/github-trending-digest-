@@ -71,7 +71,8 @@
     "2026-12-03",
     "2026-12-07",
     "2026-12-09",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-13"
   ],
   "repos": [
     {
@@ -925,22 +926,28 @@
           "rank": 4,
           "stars": 92905,
           "gained": 673
+        },
+        {
+          "date": "2026-12-13",
+          "rank": 5,
+          "stars": 94117,
+          "gained": 606
         }
       ],
       "language": "TypeScript",
       "lang_color": "#3178c6",
-      "description": "A real-time global intelligence dashboard with a REST API and MCP server, covering geopolitics, conflicts, shipping, markets, and country risk.",
-      "analysis": "worldmonitor aggregates live data streams across geopolitics, armed conflicts, shipping lanes, financial markets, and country risk scores into a single self-hosted dashboard. Beyond the UI, it exposes a REST API and an MCP server, making the same data accessible to any LLM agent or automation pipeline that can speak MCP. It has the highest total star count in this list, reflecting sustained organic interest in real-time situational awareness tooling. Risk analysts, journalists, researchers, and developers building LLM pipelines that need live global-context data are the core audience.",
+      "description": "An open-source real-time global intelligence dashboard, REST API, and MCP server covering geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "analysis": "World Monitor is a self-hostable global-intelligence platform that aggregates geopolitical events, conflicts, shipping chokepoints, country risk scores, and financial markets into a real-time dashboard with 3D globe and flat WebGL map views. Alongside the web UI it ships a REST API, an MCP server (Streamable HTTP at worldmonitor.app/mcp), SDKs for Python, Ruby, and Go, a Tauri desktop app, and a terminal dashboard. It trended because its MCP server makes it immediately usable as a data source for AI agents, riding the current wave of interest in real-world context for LLM-powered workflows. Analysts, researchers, journalists, and developers building geopolitically-aware AI agents will find the most value here; it runs fully locally via Docker with Ollama for local AI.",
       "llm_api": "optional",
-      "llm_api_note": "Dashboard runs standalone; MCP server exposes data to agents with no LLM required.",
+      "llm_api_note": "Runs fully without LLM; local Ollama and optional OpenRouter; MCP server available",
       "topics": [
         "MCP & Integrations",
         "Productivity & Research"
       ],
       "first_seen": "2026-07-26",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "best_rank": 2,
-      "latest_stars": 92905,
+      "latest_stars": 94117,
       "max_gained": 12085
     },
     {
@@ -2989,22 +2996,28 @@
           "rank": 5,
           "stars": 171456,
           "gained": 2051
+        },
+        {
+          "date": "2026-12-13",
+          "rank": 2,
+          "stars": 211873,
+          "gained": 1323
         }
       ],
       "language": "JavaScript",
       "lang_color": "#f1e05a",
-      "description": "Pushes AI coding agents toward a minimalist approach—the best code is the code you never write",
-      "analysis": "Ponytail is a prompt-based skill that steers AI coding agents toward minimal, purposeful implementations, pushing against the tendency of LLMs to over-engineer solutions with boilerplate, redundant abstractions, and unnecessary helpers. Its viral spike reflects widespread developer frustration with verbose AI-generated code and the instantly shareable 'best code is no code' tagline that resonated across social feeds. Developers using Claude Code, Codex, or Cursor who want leaner, more maintainable AI-assisted output will install it as a plugin or rules file in minutes. No API key or extra tooling is required beyond a compatible coding-agent host.",
-      "llm_api": "required",
-      "llm_api_note": "Requires a coding-agent host (Claude Code, Codex, Cursor, etc.)",
+      "description": "Makes your AI agent think like the laziest senior dev in the room.",
+      "analysis": "Ponytail is an opinionated prompt-and-skill package for AI coding agents that enforces minimal, correct code by making the agent reuse before it writes, skip unnecessary abstractions, and never drop validation or security. It ships slash commands for multi-round diff review, full-repo audit, ticket-to-PR workflows, and a debt ledger built from inline shortcut comments. Self-reported benchmarks show -53% code, -41% time, and -26% cost. It trended because developers frustrated by over-engineered AI output are actively searching for guardrails, and 211k stars suggests it has been building momentum well before this week. It fits developers working in Claude Code, Codex, Cursor, Copilot, or Gemini CLI on any stack.",
+      "llm_api": "optional",
+      "llm_api_note": "Prompt loaded into your existing agent; no separate API key required",
       "topics": [
         "Agent Skills & Plugins",
         "Developer Tools"
       ],
       "first_seen": "2026-09-03",
-      "last_seen": "2026-10-21",
+      "last_seen": "2026-12-13",
       "best_rank": 1,
-      "latest_stars": 171456,
+      "latest_stars": 211873,
       "max_gained": 2813
     },
     {
@@ -3098,23 +3111,29 @@
           "rank": 1,
           "stars": 36735,
           "gained": 469
+        },
+        {
+          "date": "2026-12-13",
+          "rank": 1,
+          "stars": 38978,
+          "gained": 1067
         }
       ],
       "language": "JavaScript",
       "lang_color": "#f1e05a",
-      "description": "A local plugin that keeps tool output out of coding agents' context windows, using a sandbox and SQLite FTS5 search.",
-      "analysis": "context-mode is a local plugin for coding agents that solves the \"context stuffing\" problem: instead of dumping verbose tool and shell output directly into the LLM's context window, it stores results in a local SQLite database with FTS5 full-text search and surfaces only relevant excerpts on demand. This keeps the active context lean and focused, reducing token waste and preventing the agent from losing track of earlier instructions. It trended today because context-window bloat is one of the most complained-about pain points in long-running agentic coding sessions. Developers who run Claude Code, Cursor, or Codex on large codebases will find it immediately useful.",
-      "llm_api": "required",
-      "llm_api_note": "Plugin for coding agents — requires a Claude Code, Codex, or Cursor host.",
+      "description": "A free, local plugin that keeps tool output out of a coding agent's context window, using a sandbox and SQLite FTS5 search.",
+      "analysis": "Context Mode is a local plugin for AI coding agents (Claude Code, Codex, Gemini CLI, Copilot, and others) that prevents large tool outputs — test runs, logs, file reads, API responses — from flooding the context window. It runs tasks in a sandboxed subprocess, stores the full output in a local SQLite FTS5 index, and returns only the slice the agent asks for, reporting a median 99.4% reduction in output bytes. It likely trended because context-window management is now one of the sharpest pain points for heavy coding-agent users, and a local, zero-telemetry solution is appealing. Developers who run long test suites, large file reads, or curl-heavy workflows through an AI agent will find the most value here.",
+      "llm_api": "optional",
+      "llm_api_note": "Plugin for existing coding agents; no LLM API of its own (optional paid Gateway separate)",
       "topics": [
         "Agent Skills & Plugins",
-        "RAG & Memory"
+        "Developer Tools"
       ],
       "first_seen": "2026-09-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "best_rank": 1,
-      "latest_stars": 36735,
-      "max_gained": 978
+      "latest_stars": 38978,
+      "max_gained": 1067
     },
     {
       "owner": "jo-inc",
@@ -3724,22 +3743,28 @@
           "rank": 2,
           "stars": 85138,
           "gained": 453
+        },
+        {
+          "date": "2026-12-13",
+          "rank": 3,
+          "stars": 86987,
+          "gained": 835
         }
       ],
       "language": "JavaScript",
       "lang_color": "#f1e05a",
-      "description": "A coding-agent skill for multi-phase security audits that produces independently verified, machine-readable findings.",
-      "analysis": "Cloudflare's security-audit-skill adds a structured, multi-phase security review workflow to any compatible coding agent. Each phase produces independently verified, machine-readable findings that can feed directly into CI pipelines or ticketing systems, eliminating the subjective inconsistency of ad-hoc LLM security prompts. Cloudflare's brand lends immediate credibility to the methodology, which likely triggered the spike in stars. It fits DevSecOps teams who already use coding agents (Claude Code, Cursor, Codex) and want repeatable, auditable security coverage without bespoke tooling.",
-      "llm_api": "required",
-      "llm_api_note": "Skill for coding agents — requires a compatible agent host (e.g. Claude Code).",
+      "description": "A coding-agent skill for running multi-phase security audits that produce independently verified, machine-readable findings.",
+      "analysis": "Cloudflare's security-audit-skill turns any coding agent with sub-agent support into a security auditor: it splits a codebase into units, dispatches isolated read-only reviewer agents in parallel, then runs cross-unit and follow-up passes to produce ranked reports, SARIF output, and a reusable baseline for diff reviews in CI. A six-phase 'deep audit' workflow adds candidate validation and sandbox reproduction. It trended because Cloudflare's publisher credibility and the growing appetite for agentic security tooling in CI pipelines created a natural viral moment. AppSec engineers and development teams doing regular high-stakes code review will get the most out of it; it was tested on claude-opus-5-5 and gpt-6.1-sol.",
+      "llm_api": "optional",
+      "llm_api_note": "Needs a coding agent with sub-agent support; no separate key — uses agent's model provider",
       "topics": [
         "Agent Skills & Plugins",
         "Security & Privacy"
       ],
       "first_seen": "2026-09-17",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-13",
       "best_rank": 1,
-      "latest_stars": 85138,
+      "latest_stars": 86987,
       "max_gained": 3606
     },
     {
@@ -6291,6 +6316,34 @@
       "best_rank": 5,
       "latest_stars": 23444,
       "max_gained": 175
+    },
+    {
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "appearances": [
+        {
+          "date": "2026-12-13",
+          "rank": 4,
+          "stars": 11542,
+          "gained": 1651
+        }
+      ],
+      "language": "TypeScript",
+      "lang_color": "#3178c6",
+      "description": "A cross-platform client that aggregates images, videos, audio, novels, and game resources, with search, offline downloads, and privacy controls.",
+      "analysis": "Hentai-Park is a cross-platform adult content aggregation client (Android, iOS, Windows, and self-hosted web) that pulls images, video, ASMR, novels, and games from multiple third-party sites into a single interface. It does not host content itself — it provides a unified front-end with features like offline downloads, CBZ/PDF export, reverse image search, translation, and an app-lock privacy layer. It trended on organic interest from its target audience discovering a polished multi-platform client. Adults seeking a consolidated, privacy-aware interface for content they already browse across separate sites are the intended users; developers can self-host the web variant.",
+      "llm_api": "optional",
+      "llm_api_note": "Core features need no LLM; optional AI tavern-chat feature connects to your chosen service",
+      "topics": [
+        "Video & Media",
+        "Developer Tools"
+      ],
+      "first_seen": "2026-12-13",
+      "last_seen": "2026-12-13",
+      "best_rank": 4,
+      "latest_stars": 11542,
+      "max_gained": 1651
     }
   ]
 }
