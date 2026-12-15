@@ -72,7 +72,8 @@
     "2026-12-07",
     "2026-12-09",
     "2026-12-11",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-15"
   ],
   "repos": [
     {
@@ -2944,22 +2945,28 @@
           "rank": 4,
           "stars": 241965,
           "gained": 573
+        },
+        {
+          "date": "2026-12-15",
+          "rank": 3,
+          "stars": 272989,
+          "gained": 671
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "The self-improving AI agent built by Nous Research with a built-in learning loop.",
-      "analysis": "Hermes Agent is a self-improving conversational AI from Nous Research that creates skills from experience, refines them during use, searches past conversations, and builds a persistent model of each user across sessions. It runs on Telegram, Discord, Slack, WhatsApp, Signal, and local CLI, and supports multiple LLM providers including local models. The Nous Research brand and the self-improvement angle—rare among deployed agents—drove today's interest. Data scientists, researchers, and power users who want a portable, multi-platform assistant that genuinely learns their preferences over time are the primary audience.",
+      "description": "The agent that grows with you.",
+      "analysis": "Hermes Agent is a self-hosted, persistent AI agent by Nous Research that learns from interactions, builds a user profile over time, and runs unattended tasks via a built-in cron scheduler. A single gateway process connects it to Telegram, Discord, Slack, WhatsApp, Signal, and the CLI, while isolated subagents handle parallel work and MCP server integration extends its capabilities. Trending on organic interest from Nous Research's large community and steady contributor momentum following its migration path from Claude Code and Codex CLI. Developers and power users who want an always-on, self-improving agent accessible from any chat platform—running on a cheap VPS, GPU cluster, or serverless infrastructure—are the primary audience.",
       "llm_api": "required",
-      "llm_api_note": "Needs an LLM backend; local models (Ollama, etc.) supported",
+      "llm_api_note": "BYO key (Nous Portal/OpenRouter/OpenAI); no fully local path documented",
       "topics": [
         "AI Agents",
-        "RAG & Memory"
+        "Productivity & Research"
       ],
       "first_seen": "2026-09-03",
-      "last_seen": "2026-09-05",
+      "last_seen": "2026-12-15",
       "best_rank": 3,
-      "latest_stars": 241965,
+      "latest_stars": 272989,
       "max_gained": 778
     },
     {
@@ -3070,24 +3077,29 @@
           "rank": 1,
           "stars": 45723,
           "gained": 734
+        },
+        {
+          "date": "2026-12-15",
+          "rank": 2,
+          "stars": 106612,
+          "gained": 3188
         }
       ],
       "language": "TypeScript",
       "lang_color": "#3178c6",
-      "description": "Write HTML. Render video. Built for agents.",
-      "analysis": "HyperFrames is an open-source CLI and framework that converts HTML and CSS compositions into deterministic MP4 videos, letting developers describe animations with data attributes rather than proprietary timelines. It ships 'agent skills' that teach AI coding tools (Claude, Cursor, Codex) the full video-production workflow, making it one of the first tools explicitly designed for agent-driven content generation. The project likely trended today due to growing interest in automating video creation with AI agents — a use case previously locked behind expensive proprietary platforms. Frontend developers, AI agent builders, and DevOps teams running video pipelines in CI/CD will find it immediately useful.",
+      "description": "An open-source AI video editor where you write HTML and render MP4 video.",
+      "analysis": "HyperFrames is an open-source video rendering framework from HeyGen where compositions are written as plain HTML and CSS, and headless Chrome plus FFmpeg encode the output as deterministic, frame-exact MP4 files. It supports animations via GSAP, Lottie, Three.js, and Web Animations API, making it composable with the existing web design ecosystem without requiring a build step. HeyGen open-sourcing this core tool is the trending catalyst, and its agent-first design—with skills for Claude Code, Codex, Cursor, and Gemini CLI—aligns perfectly with the current wave of AI-driven programmatic content workflows. Frontend developers and AI agent builders who want to generate or edit video programmatically in CI pipelines or automated marketing workflows will get the most out of it.",
       "llm_api": "optional",
-      "llm_api_note": "Ships agent skills for AI coding tools; runs fully locally with no LLM key",
+      "llm_api_note": "Claude/Codex/Cursor agent skills available; core HTML-to-video rendering needs no LLM",
       "topics": [
-        "AI Agents",
         "Video & Media",
         "Developer Tools"
       ],
       "first_seen": "2026-09-07",
-      "last_seen": "2026-09-07",
+      "last_seen": "2026-12-15",
       "best_rank": 1,
-      "latest_stars": 45723,
-      "max_gained": 734
+      "latest_stars": 106612,
+      "max_gained": 3188
     },
     {
       "owner": "mksglu",
@@ -6215,23 +6227,29 @@
           "rank": 2,
           "stars": 9887,
           "gained": 602
+        },
+        {
+          "date": "2026-12-15",
+          "rank": 1,
+          "stars": 15901,
+          "gained": 1689
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "Autonomous hacking agent for red teams.",
-      "analysis": "Decepticon is an autonomous red-team agent that orchestrates 16 specialized sub-agents to execute complete attack chains—from reconnaissance through lateral movement and C2—inside an isolated Kali Linux sandbox. It scored 102 of 104 on XBOW security benchmarks and can function as an MCP server for Claude Code or Codex, extending AI coding agents with offensive capabilities. It likely trended due to its impressive benchmark numbers and the rapid growth of LLM-powered security tooling. Red teamers, penetration testers, and security researchers with explicitly authorized engagement targets are the intended audience.",
+      "description": "An autonomous hacking agent for red team work.",
+      "analysis": "Decepticon is an autonomous red team agent that runs multi-step attack chains—reconnaissance, exploitation, privilege escalation, and lateral movement—against operator-approved targets in an isolated Kali Linux sandbox. Unlike simple scanners, it deploys 16 specialist agents organized by kill-chain phase, with findings persisted in a Neo4j knowledge graph and results accessible via a terminal CLI or MCP server. It likely trended due to its impressive XBOW benchmark result (102/104) and the simultaneous release of its Python SDK and MCP server for Claude Code and Codex integration. Security researchers and authorized penetration testers who need AI-driven attack automation with flexible model routing—including local Ollama as a fallback—are its primary audience.",
       "llm_api": "required",
-      "llm_api_note": "BYO key (Anthropic/OpenAI/Gemini/…); local Ollama also works",
+      "llm_api_note": "BYO key (OpenAI/Anthropic/etc.); local Ollama supported via tier-based fallback",
       "topics": [
-        "Security & Privacy",
-        "AI Agents"
+        "AI Agents",
+        "Security & Privacy"
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
-      "best_rank": 2,
-      "latest_stars": 9887,
-      "max_gained": 602
+      "last_seen": "2026-12-15",
+      "best_rank": 1,
+      "latest_stars": 15901,
+      "max_gained": 1689
     },
     {
       "owner": "hindsightai",
@@ -6327,23 +6345,55 @@
           "rank": 4,
           "stars": 11542,
           "gained": 1651
+        },
+        {
+          "date": "2026-12-15",
+          "rank": 5,
+          "stars": 17255,
+          "gained": 2655
         }
       ],
       "language": "TypeScript",
       "lang_color": "#3178c6",
-      "description": "A cross-platform client that aggregates images, videos, audio, novels, and game resources, with search, offline downloads, and privacy controls.",
-      "analysis": "Hentai-Park is a cross-platform adult content aggregation client (Android, iOS, Windows, and self-hosted web) that pulls images, video, ASMR, novels, and games from multiple third-party sites into a single interface. It does not host content itself — it provides a unified front-end with features like offline downloads, CBZ/PDF export, reverse image search, translation, and an app-lock privacy layer. It trended on organic interest from its target audience discovering a polished multi-platform client. Adults seeking a consolidated, privacy-aware interface for content they already browse across separate sites are the intended users; developers can self-host the web variant.",
-      "llm_api": "optional",
+      "description": "A cross-platform client that aggregates adult image, video, audio, novel, and game content.",
+      "analysis": "HentaiPark is a cross-platform content aggregator built with Flutter (Dart) and Rust that pulls adult images, video, ASMR audio, novels, and game resources from third-party sites without hosting the original content itself. It includes offline downloads, manga viewing modes, encrypted backups, reverse image search, and privacy features such as app lock, incognito browsing, and cover blur, with Android as the primary polished platform and Windows and Linux as previews. Trending on organic interest—its feature-rich, privacy-focused design likely drives periodic viral attention from the adult content and open-source cross-platform app communities. Adults in jurisdictions where such content is legal, and Flutter developers studying a large cross-platform media aggregator codebase, are the intended audience.",
+      "llm_api": "none",
       "llm_api_note": "Core features need no LLM; optional AI tavern-chat feature connects to your chosen service",
       "topics": [
-        "Video & Media",
-        "Developer Tools"
+        "Video & Media"
       ],
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-15",
       "best_rank": 4,
-      "latest_stars": 11542,
-      "max_gained": 1651
+      "latest_stars": 17255,
+      "max_gained": 2655
+    },
+    {
+      "owner": "horizon-rust",
+      "repo": "horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "appearances": [
+        {
+          "date": "2026-12-15",
+          "rank": 4,
+          "stars": 13925,
+          "gained": 1215
+        }
+      ],
+      "language": "Rust",
+      "lang_color": "#dea584",
+      "description": "A Rust rewrite of Minecraft 26.3.",
+      "analysis": "Horizon is a complete, from-scratch Rust reimplementation of the Minecraft Java Edition client (version 26.3) that runs existing worlds, vanilla servers, and third-party servers without modification. It targets 38% more FPS than Java Edition with Sodium and starts 3.5× faster, while adding a native mod system with a Rust mod API, view distances up to 1,024 chunks, controller support, and HDR. A recent stable or major-version release is the likely trending trigger, drawing attention from both the Minecraft modding community and Rust developers watching a high-profile showcase of Rust's capabilities in game engine development. Minecraft Java players seeking performance gains and Rust developers interested in contributing to a large-scale systems project are the target users.",
+      "llm_api": "none",
+      "topics": [
+        "Systems & Libraries",
+        "Gaming & Engines"
+      ],
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "best_rank": 4,
+      "latest_stars": 13925,
+      "max_gained": 1215
     }
   ]
 }

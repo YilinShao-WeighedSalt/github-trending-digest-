@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-15",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {
+      "rank": 1,
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars": 15901,
+      "gained_today": 1689,
+      "description": "An autonomous hacking agent for red team work.",
+      "analysis": "Decepticon is an autonomous red team agent that runs multi-step attack chains—reconnaissance, exploitation, privilege escalation, and lateral movement—against operator-approved targets in an isolated Kali Linux sandbox. Unlike simple scanners, it deploys 16 specialist agents organized by kill-chain phase, with findings persisted in a Neo4j knowledge graph and results accessible via a terminal CLI or MCP server. It likely trended due to its impressive XBOW benchmark result (102/104) and the simultaneous release of its Python SDK and MCP server for Claude Code and Codex integration. Security researchers and authorized penetration testers who need AI-driven attack automation with flexible model routing—including local Ollama as a fallback—are its primary audience.",
+      "llm_api": "required",
+      "llm_api_note": "BYO key (OpenAI/Anthropic/etc.); local Ollama supported via tier-based fallback",
+      "topics": ["AI Agents", "Security & Privacy"]
+    },
+    {
+      "rank": 2,
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "language": "TypeScript",
+      "stars": 106612,
+      "gained_today": 3188,
+      "description": "An open-source AI video editor where you write HTML and render MP4 video.",
+      "analysis": "HyperFrames is an open-source video rendering framework from HeyGen where compositions are written as plain HTML and CSS, and headless Chrome plus FFmpeg encode the output as deterministic, frame-exact MP4 files. It supports animations via GSAP, Lottie, Three.js, and Web Animations API, making it composable with the existing web design ecosystem without requiring a build step. HeyGen open-sourcing this core tool is the trending catalyst, and its agent-first design—with skills for Claude Code, Codex, Cursor, and Gemini CLI—aligns perfectly with the current wave of AI-driven programmatic content workflows. Frontend developers and AI agent builders who want to generate or edit video programmatically in CI pipelines or automated marketing workflows will get the most out of it.",
+      "llm_api": "optional",
+      "llm_api_note": "Claude/Codex/Cursor agent skills available; core HTML-to-video rendering needs no LLM",
+      "topics": ["Video & Media", "Developer Tools"]
+    },
+    {
+      "rank": 3,
+      "owner": "NousResearch",
+      "repo": "hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "language": "Python",
+      "stars": 272989,
+      "gained_today": 671,
+      "description": "The agent that grows with you.",
+      "analysis": "Hermes Agent is a self-hosted, persistent AI agent by Nous Research that learns from interactions, builds a user profile over time, and runs unattended tasks via a built-in cron scheduler. A single gateway process connects it to Telegram, Discord, Slack, WhatsApp, Signal, and the CLI, while isolated subagents handle parallel work and MCP server integration extends its capabilities. Trending on organic interest from Nous Research's large community and steady contributor momentum following its migration path from Claude Code and Codex CLI. Developers and power users who want an always-on, self-improving agent accessible from any chat platform—running on a cheap VPS, GPU cluster, or serverless infrastructure—are the primary audience.",
+      "llm_api": "required",
+      "llm_api_note": "BYO key (Nous Portal/OpenRouter/OpenAI); no fully local path documented",
+      "topics": ["AI Agents", "Productivity & Research"]
+    },
+    {
+      "rank": 4,
+      "owner": "horizon-rust",
+      "repo": "horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "language": "Rust",
+      "stars": 13925,
+      "gained_today": 1215,
+      "description": "A Rust rewrite of Minecraft 26.3.",
+      "analysis": "Horizon is a complete, from-scratch Rust reimplementation of the Minecraft Java Edition client (version 26.3) that runs existing worlds, vanilla servers, and third-party servers without modification. It targets 38% more FPS than Java Edition with Sodium and starts 3.5× faster, while adding a native mod system with a Rust mod API, view distances up to 1,024 chunks, controller support, and HDR. A recent stable or major-version release is the likely trending trigger, drawing attention from both the Minecraft modding community and Rust developers watching a high-profile showcase of Rust's capabilities in game engine development. Minecraft Java players seeking performance gains and Rust developers interested in contributing to a large-scale systems project are the target users.",
+      "llm_api": "none",
+      "topics": ["Systems & Libraries", "Gaming & Engines"]
+    },
+    {
+      "rank": 5,
+      "owner": "twobirdsfly",
+      "repo": "Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "language": "TypeScript",
+      "stars": 17255,
+      "gained_today": 2655,
+      "description": "A cross-platform client that aggregates adult image, video, audio, novel, and game content.",
+      "analysis": "HentaiPark is a cross-platform content aggregator built with Flutter (Dart) and Rust that pulls adult images, video, ASMR audio, novels, and game resources from third-party sites without hosting the original content itself. It includes offline downloads, manga viewing modes, encrypted backups, reverse image search, and privacy features such as app lock, incognito browsing, and cover blur, with Android as the primary polished platform and Windows and Linux as previews. Trending on organic interest—its feature-rich, privacy-focused design likely drives periodic viral attention from the adult content and open-source cross-platform app communities. Adults in jurisdictions where such content is legal, and Flutter developers studying a large cross-platform media aggregator codebase, are the intended audience.",
+      "llm_api": "none",
+      "topics": ["Video & Media"]
+    }
+  ]
+}
