@@ -73,7 +73,8 @@
     "2026-12-09",
     "2026-12-11",
     "2026-12-13",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-17"
   ],
   "repos": [
     {
@@ -2104,22 +2105,28 @@
           "rank": 3,
           "stars": 317606,
           "gained": 1111
+        },
+        {
+          "date": "2026-12-17",
+          "rank": 2,
+          "stars": 350789,
+          "gained": 1341
         }
       ],
       "language": "Shell",
       "lang_color": "#89e051",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "analysis": "Matt Pocock—known for TypeScript education—released his personal collection of coding-agent skills focused on engineering discipline rather than raw capability. Skills like /grill-me, /tdd, /diagnosing-bugs, and /improve-codebase-architecture address the four core failure modes he identifies in agents: misalignment, verbosity, broken code, and messy architecture. The repo trended strongly because Pocock has a large following and community appetite for opinionated, practitioner-tested agent workflows is high. Frontend and TypeScript developers using Claude Code, Copilot, or Gemini CLI will find the most immediate value.",
+      "analysis": "A personal library of agent skills, drawn from the author's own .agents directory, that teach coding agents repeatable engineering workflows. Trending on organic interest, as agent skills remain a hot ecosystem trend and the author has a large following. Useful for developers using Claude Code or similar agents who want ready-made skills to drop in.",
       "llm_api": "required",
-      "llm_api_note": "Skill for coding agents; works with any model (Claude Code, Copilot, Gemini CLI)",
+      "llm_api_note": "Skills for coding agents — needs a host agent",
       "topics": [
         "Agent Skills & Plugins",
         "Developer Tools"
       ],
       "first_seen": "2026-08-21",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-17",
       "best_rank": 1,
-      "latest_stars": 317606,
+      "latest_stars": 350789,
       "max_gained": 3368
     },
     {
@@ -6394,6 +6401,117 @@
       "best_rank": 4,
       "latest_stars": 13925,
       "max_gained": 1215
+    },
+    {
+      "owner": "openai",
+      "repo": "plugins",
+      "url": "https://github.com/openai/plugins",
+      "appearances": [
+        {
+          "date": "2026-12-17",
+          "rank": 1,
+          "stars": 11187,
+          "gained": 1238
+        }
+      ],
+      "language": "JavaScript",
+      "lang_color": "#f1e05a",
+      "description": "OpenAI Plugins",
+      "analysis": "A collection of plugins that extend OpenAI's agent tooling (such as Codex) with extra capabilities and integrations. Trending on organic interest, likely tied to the wider plugin/skills ecosystem around coding agents. Fits developers already working in OpenAI's agent products who want to add or author plugins.",
+      "llm_api": "required",
+      "llm_api_note": "Plugins for OpenAI agents — needs the host agent",
+      "topics": [
+        "Agent Skills & Plugins",
+        "AI Agents"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "best_rank": 1,
+      "latest_stars": 11187,
+      "max_gained": 1238
+    },
+    {
+      "owner": "shanraisshan",
+      "repo": "claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "appearances": [
+        {
+          "date": "2026-12-17",
+          "rank": 3,
+          "stars": 72445,
+          "gained": 1270
+        }
+      ],
+      "language": "HTML",
+      "lang_color": "#e34c26",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "analysis": "A guide and reference collection of best practices for working with Claude Code, moving from casual vibe coding toward disciplined agentic engineering. Trending on organic interest amid continued demand for Claude Code usage tips. Aimed at developers adopting Claude Code who want patterns for prompts, configuration and workflows.",
+      "llm_api": "required",
+      "llm_api_note": "Guidance for Claude Code (Claude subscription/API)",
+      "topics": [
+        "AI Agents",
+        "Developer Tools"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "best_rank": 3,
+      "latest_stars": 72445,
+      "max_gained": 1270
+    },
+    {
+      "owner": "google-gemini",
+      "repo": "gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "appearances": [
+        {
+          "date": "2026-12-17",
+          "rank": 4,
+          "stars": 5914,
+          "gained": 242
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "analysis": "Official skills that teach coding agents how to use the Gemini API, SDK and model/agent interactions correctly. Trending on organic interest, in line with the broader skills-format trend across vendors. Useful for developers building on Gemini who use agents to write that code.",
+      "llm_api": "required",
+      "llm_api_note": "Gemini API key plus a host coding agent",
+      "topics": [
+        "Agent Skills & Plugins",
+        "LLM Infrastructure"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "best_rank": 4,
+      "latest_stars": 5914,
+      "max_gained": 242
+    },
+    {
+      "owner": "danieldaeschle",
+      "repo": "rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "appearances": [
+        {
+          "date": "2026-12-17",
+          "rank": 5,
+          "stars": 3038,
+          "gained": 669
+        }
+      ],
+      "language": "Rust",
+      "lang_color": "#dea584",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "analysis": "A fast, native Microsoft Teams chat client written in Rust, as a lighter alternative to the heavy official app. Trending on organic interest, likely because many users dislike Teams' resource usage. Fits Teams users on desktop who want a snappier client.",
+      "llm_api": "none",
+      "topics": [
+        "Productivity & Research",
+        "Systems & Libraries"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "best_rank": 5,
+      "latest_stars": 3038,
+      "max_gained": 669
     }
   ]
 }
