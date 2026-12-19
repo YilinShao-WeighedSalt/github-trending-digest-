@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {"rank":1,"owner":"google","repo":"GNM","url":"https://github.com/google/GNM","language":"Python","stars":2885,"gained_today":329,
+     "description":"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+     "analysis":"GNM is a parametric 3D statistical model of the human head and face, controllable via identity, expression and pose, with internal anatomy like eyes, teeth and tongue. Its GNM Prediction package turns RGB images and monocular video into 3D head meshes. It likely trended on the fresh GNM Prediction release (Dec 17) from Google. Fits graphics, avatar and computer-vision researchers working in Python.",
+     "llm_api":"none","topics":["Science & ML","Video & Media"]},
+    {"rank":2,"owner":"Leonxlnx","repo":"cinetic","url":"https://github.com/Leonxlnx/cinetic","language":"TypeScript","stars":5234,"gained_today":1319,
+     "description":"Creates cinematic launch films and motion design from code, directed by a coding agent.",
+     "analysis":"Cinetic is a motion-design skill for coding agents: given a brief, it helps the agent write the script, animate artwork, cut to music and verify the export, producing a film plus editable code. It installs as a plugin for Codex CLI and Claude Code. It likely trended on the agent-skills hype cycle and a visually striking demo format. Suits developers and founders making product launch videos; needs Python, FFmpeg for local rendering.",
+     "llm_api":"required","llm_api_note":"Skill for Codex CLI / Claude Code — needs a host coding agent","topics":["Agent Skills & Plugins","Video & Media","Design"]},
+    {"rank":3,"owner":"sickn33","repo":"agentic-awesome-skills","url":"https://github.com/sickn33/agentic-awesome-skills","language":"Python","stars":52123,"gained_today":83,
+     "description":"A collection of 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor, and Gemini CLI.",
+     "analysis":"A large catalogue of reusable skills that plug into coding agents such as Claude Code, Codex, Cursor and Gemini CLI, saving users from writing common agent instructions from scratch. Trending on organic interest, riding the broad agent-skills ecosystem wave. Useful for developers who run AI coding agents and want ready-made workflows.",
+     "llm_api":"required","llm_api_note":"Skills for Claude Code, Codex, Cursor, Gemini CLI","topics":["Agent Skills & Plugins","AI Agents"]},
+    {"rank":4,"owner":"HiveForensics-AI","repo":"knolo-core","url":"https://github.com/HiveForensics-AI/knolo-core","language":"JavaScript","stars":437,"gained_today":12,
+     "description":"A local-first framework for AI agents to share knowledge through portable, verifiable knowledge images.",
+     "analysis":"Knolo packs knowledge into portable, digest-pinned Knowledge Images that agents mount locally, with queries returning receipts and retrieving a minimal evidence set. It is deterministic, needs no vector DB and does not itself call a model. Trending on organic interest. Fits teams building multi-agent systems who want verifiable, local knowledge sharing.",
+     "llm_api":"optional","llm_api_note":"Core calls no model; optional CLI ask defaults to local Ollama","topics":["RAG & Memory","AI Agents"]},
+    {"rank":5,"owner":"mattpocock","repo":"skills","url":"https://github.com/mattpocock/skills","language":"Shell","stars":353019,"gained_today":1170,
+     "description":"A set of skills for engineers, taken from the author's own .agents directory.",
+     "analysis":"A curated set of agent skills for engineers, pulled from the author's own .agents directory, covering everyday software-engineering workflows. Likely trending thanks to the author's large developer following and the ongoing agent-skills hype. Best for developers using AI coding agents who want proven, opinionated skill definitions.",
+     "llm_api":"required","llm_api_note":"Agent skills — need a host coding agent","topics":["Agent Skills & Plugins","Developer Tools"]}
+  ]
+}
