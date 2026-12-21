@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-21",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {"rank":1,"owner":"Leonxlnx","repo":"cinetic","url":"https://github.com/Leonxlnx/cinetic","language":"TypeScript","stars":8735,"gained_today":1919,
+     "description":"Generates cinematic launch films and motion design from code, guided by a coding agent.",
+     "analysis":"An MIT-licensed motion-design skill that lets a coding agent script, animate, cut to music and verify product launch films, leaving you editable source. It likely trended on the v3 release, which adds Cinetic Studio. Fits Claude Code or Codex CLI users who need launch videos; rendering needs Python 3.10+ and FFmpeg.",
+     "llm_api":"required","llm_api_note":"Skill for Claude Code / Codex CLI; needs a host coding agent",
+     "topics":["Agent Skills & Plugins","Video & Media","Design"]},
+    {"rank":2,"owner":"google","repo":"GNM","url":"https://github.com/google/GNM","language":"Python","stars":6507,"gained_today":1826,
+     "description":"An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+     "analysis":"Open-source (Apache 2.0) statistical 3D human models, with GNM Head and a fitting stack that recovers 3D head meshes from images and video. It likely trended because a GNM Body preview was released today and GNM Prediction landed on Dec 17. Useful to graphics, avatar and vision researchers working in NumPy, JAX, PyTorch or TensorFlow.",
+     "llm_api":"none","topics":["Science & ML"]},
+    {"rank":3,"owner":"openhackai","repo":"OpenHack","url":"https://github.com/openhackai/OpenHack","language":"TypeScript","stars":4020,"gained_today":1189,
+     "description":"A penetration testing harness, described as the top open-source option of its kind.",
+     "analysis":"A local AI security scanner with source-code scans that produce findings with proof-of-concept write-ups, and Docker-sandboxed pentests of web apps you are authorized to test. Trending on organic interest, in a busy AI-security-agent space. Suits AppSec engineers and bug hunters; it works with OpenAI, Anthropic, Codex/Claude Code logins or local OpenAI-compatible endpoints.",
+     "llm_api":"required","llm_api_note":"BYO key or Codex/Claude login; local Ollama/vLLM endpoint works",
+     "topics":["Security & Privacy","AI Agents"]},
+    {"rank":4,"owner":"debpalash","repo":"VoiceStudio","url":"https://github.com/debpalash/VoiceStudio","language":"Python","stars":133073,"gained_today":1738,
+     "description":"A fully local, open-source alternative to ElevenLabs covering voice cloning, dubbing, and transcription.",
+     "analysis":"An AGPL-3.0 app for voice cloning, voice design, video dubbing, dictation, transcription and audiobooks across 646 languages, all on your own hardware with no account. Trending on organic interest. Fits creators and developers wanting a local ElevenLabs alternative; note some model weights, such as the default OmniVoice, are non-commercial.",
+     "llm_api":"none","llm_api_note":"Local speech models only; no LLM",
+     "topics":["Video & Media","Science & ML"]},
+    {"rank":5,"owner":"fastrepl","repo":"anarlog","url":"https://github.com/fastrepl/anarlog","language":"Rust","stars":12495,"gained_today":791,
+     "description":"A local-first, open-source AI notepad for private meetings, positioned as an alternative to Granola.",
+     "analysis":"A local-first meeting notepad that records device audio without a bot joining the call, transcribes it and generates notes, stored in local SQLite with Markdown export. Trending on organic interest in private AI note-taking. Fits people who want Granola-style notes while keeping data on-device with Ollama or LM Studio.",
+     "llm_api":"optional","llm_api_note":"Local Ollama/LM Studio works; BYO key optional",
+     "topics":["Productivity & Research","Documents & Data"]}
+  ]
+}

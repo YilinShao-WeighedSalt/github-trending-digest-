@@ -75,7 +75,8 @@
     "2026-12-13",
     "2026-12-15",
     "2026-12-17",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-21"
   ],
   "repos": [
     {
@@ -3684,22 +3685,28 @@
           "rank": 3,
           "stars": 86625,
           "gained": 1588
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 4,
+          "stars": 133073,
+          "gained": 1738
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "A local, open-source alternative to ElevenLabs covering voice cloning, dubbing, transcription, and audiobooks in 646 languages.",
-      "analysis": "VoiceStudio is a fully local, open-source voice platform that covers voice cloning, dubbing, transcription, and audiobook generation across 646 languages—all running on your own hardware with no cloud dependency or API fees. It trended today as privacy-conscious developers and content creators sought a high-quality alternative to subscription voice services like ElevenLabs. The Python codebase and broad language coverage make it accessible to researchers, indie developers, and media professionals alike. Anyone working in multilingual voice synthesis or wanting to eliminate per-character API costs will find it immediately useful.",
+      "description": "A fully local, open-source alternative to ElevenLabs covering voice cloning, dubbing, and transcription.",
+      "analysis": "An AGPL-3.0 app for voice cloning, voice design, video dubbing, dictation, transcription and audiobooks across 646 languages, all on your own hardware with no account. Trending on organic interest. Fits creators and developers wanting a local ElevenLabs alternative; note some model weights, such as the default OmniVoice, are non-commercial.",
       "llm_api": "none",
-      "llm_api_note": "Fully local voice models; no LLM API key needed",
+      "llm_api_note": "Local speech models only; no LLM",
       "topics": [
         "Video & Media",
         "Science & ML"
       ],
       "first_seen": "2026-09-15",
-      "last_seen": "2026-10-25",
+      "last_seen": "2026-12-21",
       "best_rank": 1,
-      "latest_stars": 86625,
+      "latest_stars": 133073,
       "max_gained": 4712
     },
     {
@@ -6530,22 +6537,27 @@
           "rank": 1,
           "stars": 2885,
           "gained": 329
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 2,
+          "stars": 6507,
+          "gained": 1826
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "analysis": "GNM is a parametric 3D statistical model of the human head and face, controllable via identity, expression and pose, with internal anatomy like eyes, teeth and tongue. Its GNM Prediction package turns RGB images and monocular video into 3D head meshes. It likely trended on the fresh GNM Prediction release (Dec 17) from Google. Fits graphics, avatar and computer-vision researchers working in Python.",
+      "analysis": "Open-source (Apache 2.0) statistical 3D human models, with GNM Head and a fitting stack that recovers 3D head meshes from images and video. It likely trended because a GNM Body preview was released today and GNM Prediction landed on Dec 17. Useful to graphics, avatar and vision researchers working in NumPy, JAX, PyTorch or TensorFlow.",
       "llm_api": "none",
       "topics": [
-        "Science & ML",
-        "Video & Media"
+        "Science & ML"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-21",
       "best_rank": 1,
-      "latest_stars": 2885,
-      "max_gained": 329
+      "latest_stars": 6507,
+      "max_gained": 1826
     },
     {
       "owner": "Leonxlnx",
@@ -6557,24 +6569,30 @@
           "rank": 2,
           "stars": 5234,
           "gained": 1319
+        },
+        {
+          "date": "2026-12-21",
+          "rank": 1,
+          "stars": 8735,
+          "gained": 1919
         }
       ],
       "language": "TypeScript",
       "lang_color": "#3178c6",
-      "description": "Creates cinematic launch films and motion design from code, directed by a coding agent.",
-      "analysis": "Cinetic is a motion-design skill for coding agents: given a brief, it helps the agent write the script, animate artwork, cut to music and verify the export, producing a film plus editable code. It installs as a plugin for Codex CLI and Claude Code. It likely trended on the agent-skills hype cycle and a visually striking demo format. Suits developers and founders making product launch videos; needs Python, FFmpeg for local rendering.",
+      "description": "Generates cinematic launch films and motion design from code, guided by a coding agent.",
+      "analysis": "An MIT-licensed motion-design skill that lets a coding agent script, animate, cut to music and verify product launch films, leaving you editable source. It likely trended on the v3 release, which adds Cinetic Studio. Fits Claude Code or Codex CLI users who need launch videos; rendering needs Python 3.10+ and FFmpeg.",
       "llm_api": "required",
-      "llm_api_note": "Skill for Codex CLI / Claude Code — needs a host coding agent",
+      "llm_api_note": "Skill for Claude Code / Codex CLI; needs a host coding agent",
       "topics": [
         "Agent Skills & Plugins",
         "Video & Media",
         "Design"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "best_rank": 2,
-      "latest_stars": 5234,
-      "max_gained": 1319
+      "last_seen": "2026-12-21",
+      "best_rank": 1,
+      "latest_stars": 8735,
+      "max_gained": 1919
     },
     {
       "owner": "sickn33",
@@ -6631,6 +6649,62 @@
       "best_rank": 4,
       "latest_stars": 437,
       "max_gained": 12
+    },
+    {
+      "owner": "openhackai",
+      "repo": "OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "appearances": [
+        {
+          "date": "2026-12-21",
+          "rank": 3,
+          "stars": 4020,
+          "gained": 1189
+        }
+      ],
+      "language": "TypeScript",
+      "lang_color": "#3178c6",
+      "description": "A penetration testing harness, described as the top open-source option of its kind.",
+      "analysis": "A local AI security scanner with source-code scans that produce findings with proof-of-concept write-ups, and Docker-sandboxed pentests of web apps you are authorized to test. Trending on organic interest, in a busy AI-security-agent space. Suits AppSec engineers and bug hunters; it works with OpenAI, Anthropic, Codex/Claude Code logins or local OpenAI-compatible endpoints.",
+      "llm_api": "required",
+      "llm_api_note": "BYO key or Codex/Claude login; local Ollama/vLLM endpoint works",
+      "topics": [
+        "Security & Privacy",
+        "AI Agents"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "best_rank": 3,
+      "latest_stars": 4020,
+      "max_gained": 1189
+    },
+    {
+      "owner": "fastrepl",
+      "repo": "anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "appearances": [
+        {
+          "date": "2026-12-21",
+          "rank": 5,
+          "stars": 12495,
+          "gained": 791
+        }
+      ],
+      "language": "Rust",
+      "lang_color": "#dea584",
+      "description": "A local-first, open-source AI notepad for private meetings, positioned as an alternative to Granola.",
+      "analysis": "A local-first meeting notepad that records device audio without a bot joining the call, transcribes it and generates notes, stored in local SQLite with Markdown export. Trending on organic interest in private AI note-taking. Fits people who want Granola-style notes while keeping data on-device with Ollama or LM Studio.",
+      "llm_api": "optional",
+      "llm_api_note": "Local Ollama/LM Studio works; BYO key optional",
+      "topics": [
+        "Productivity & Research",
+        "Documents & Data"
+      ],
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "best_rank": 5,
+      "latest_stars": 12495,
+      "max_gained": 791
     }
   ]
 }
