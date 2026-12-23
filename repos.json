@@ -76,7 +76,8 @@
     "2026-12-15",
     "2026-12-17",
     "2026-12-19",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-23"
   ],
   "repos": [
     {
@@ -5571,22 +5572,28 @@
           "rank": 5,
           "stars": 23337,
           "gained": 449
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 5,
+          "stars": 27146,
+          "gained": 430
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "Agent Skills for Google products and technologies",
-      "analysis": "Google's official skills repository packages task-specific guidance for GCP, GKE, BigQuery, Cloud Storage, AI/ML, security, monitoring, and Google Ads into agent-loadable skills, with bundled plugins (skill + MCP server) for Claude Code, Codex, and Antigravity CLI. This solves the problem of agents making costly or incorrect calls against Google's sprawling API surface by encoding best practices directly into the agent's context. The repo trended today because Google officially entering the agent skills ecosystem signals broad industry alignment around skills as a distribution primitive. Teams running AI agents on Google Cloud infrastructure are the primary audience.",
+      "description": "Agent Skills for Google products and technologies.",
+      "analysis": "A collection of Agent Skills that teach coding agents how to work with Google products and technologies. Trending on organic interest, consistent with the broader growth of the agent-skills ecosystem. Fits developers using Claude Code or similar skill-aware agents on Google Cloud and related stacks.",
       "llm_api": "required",
-      "llm_api_note": "Skill for coding agents (Claude Code, Codex, Antigravity CLI); Google Cloud credentials needed for some skills",
+      "llm_api_note": "Skills need a host agent (Claude Code, Gemini CLI, etc.)",
       "topics": [
         "Agent Skills & Plugins",
-        "MCP & Integrations"
+        "AI Agents"
       ],
       "first_seen": "2026-11-07",
-      "last_seen": "2026-11-07",
+      "last_seen": "2026-12-23",
       "best_rank": 5,
-      "latest_stars": 23337,
+      "latest_stars": 27146,
       "max_gained": 449
     },
     {
@@ -6543,20 +6550,27 @@
           "rank": 2,
           "stars": 6507,
           "gained": 1826
+        },
+        {
+          "date": "2026-12-23",
+          "rank": 2,
+          "stars": 8951,
+          "gained": 1059
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
       "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "analysis": "Open-source (Apache 2.0) statistical 3D human models, with GNM Head and a fitting stack that recovers 3D head meshes from images and video. It likely trended because a GNM Body preview was released today and GNM Prediction landed on Dec 17. Useful to graphics, avatar and vision researchers working in NumPy, JAX, PyTorch or TensorFlow.",
+      "analysis": "GNM provides statistical 3D parametric human models (head now, a body preview) plus a prediction suite that fits 3D head meshes from images and monocular video, with NumPy, JAX, PyTorch and TensorFlow support. It likely trended after the GNM Prediction release on Dec 17 and the GNM Body preview on Dec 21. Useful for graphics, avatar and face-tracking researchers and engineers.",
       "llm_api": "none",
       "topics": [
-        "Science & ML"
+        "Science & ML",
+        "Video & Media"
       ],
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-21",
+      "last_seen": "2026-12-23",
       "best_rank": 1,
-      "latest_stars": 6507,
+      "latest_stars": 8951,
       "max_gained": 1826
     },
     {
@@ -6705,6 +6719,91 @@
       "best_rank": 5,
       "latest_stars": 12495,
       "max_gained": 791
+    },
+    {
+      "owner": "NVIDIA",
+      "repo": "NOCA",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "appearances": [
+        {
+          "date": "2026-12-23",
+          "rank": 1,
+          "stars": 11090,
+          "gained": 2976
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "A computer-use agent and CLI for desktop, browser, and terminal workflows on isolated machines.",
+      "analysis": "NOCA is an experimental toolkit for running computer-use AI agents against desktops, browsers and terminals on isolated targets (a Multipass VM or an SSH machine) inside an NVIDIA OpenShell sandbox, with tool approvals and recorded actions. Trending on organic interest, likely helped by the NVIDIA name and the interest in secure agent sandboxing. It suits researchers and teams studying safe computer use by agents.",
+      "llm_api": "required",
+      "llm_api_note": "Needs an OpenAI-compatible model endpoint; no weights bundled",
+      "topics": [
+        "AI Agents",
+        "Sandboxes & Runtimes",
+        "Security & Privacy"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "best_rank": 1,
+      "latest_stars": 11090,
+      "max_gained": 2976
+    },
+    {
+      "owner": "deepseek-ai",
+      "repo": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "appearances": [
+        {
+          "date": "2026-12-23",
+          "rank": 3,
+          "stars": 12533,
+          "gained": 494
+        }
+      ],
+      "language": "C++",
+      "lang_color": "#f34b7d",
+      "description": "A high-performance distributed file system built for AI training and inference workloads.",
+      "analysis": "3FS (Fire-Flyer File System) is a distributed file system designed for the high-throughput storage needs of AI training and inference clusters. Trending on organic interest. It fits infrastructure engineers running large GPU clusters who need fast shared storage for datasets, checkpoints and caches.",
+      "llm_api": "none",
+      "topics": [
+        "LLM Infrastructure",
+        "Systems & Libraries"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "best_rank": 3,
+      "latest_stars": 12533,
+      "max_gained": 494
+    },
+    {
+      "owner": "kalil0321",
+      "repo": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "appearances": [
+        {
+          "date": "2026-12-23",
+          "rank": 4,
+          "stars": 8522,
+          "gained": 851
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "Reverse engineers any website into a typed API client, and works with Claude Code, Codex, and Cursor.",
+      "analysis": "It captures a site's network traffic (HAR) while a browser is driven by you or an agent, then has a model write a typed API client in one of ten languages. Trending on organic interest, riding the wave of agent-driven automation. Fits developers who want API access to sites without official APIs, using Claude Code, Codex, Cursor or local Ollama.",
+      "llm_api": "required",
+      "llm_api_note": "Model backend (Claude/Codex/Gemini key or login); local Ollama works",
+      "topics": [
+        "Developer Tools",
+        "Agent Skills & Plugins",
+        "AI Agents"
+      ],
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "best_rank": 4,
+      "latest_stars": 8522,
+      "max_gained": 851
     }
   ]
 }
