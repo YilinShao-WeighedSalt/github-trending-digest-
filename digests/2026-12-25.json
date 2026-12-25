@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {"rank":1,"owner":"Thysrael","repo":"Horizon","url":"https://github.com/Thysrael/Horizon","language":"Python","stars":17965,"gained_today":1026,
+     "description":"An AI-powered news radar that generates daily briefings in English and Chinese.",
+     "analysis":"Horizon collects news from many sources and uses an LLM to filter, summarize and publish bilingual (English/Chinese) daily briefings. It fits anyone who wants an automated personal news digest or a self-hosted briefing pipeline. Trending on organic interest.",
+     "llm_api":"required","llm_api_note":"Needs an LLM API key for summarization","topics":["Productivity & Research","AI Agents"]},
+    {"rank":2,"owner":"ccch1mneyyy","repo":"dsh-Go","url":"https://github.com/ccch1mneyyy/dsh-Go","language":"Dart","stars":77545,"gained_today":2386,
+     "description":"A mobile app that runs AI coding agents locally on a phone and can also remotely control a computer.",
+     "analysis":"A Dart/Flutter mobile app that runs AI coding agents on a phone and can remotely control a computer, so you can code with agents from anywhere. It suits developers who want mobile access to agent workflows. Trending on organic interest; the star count is unusually high and worth treating cautiously.",
+     "llm_api":"required","llm_api_note":"Coding agents need a hosted LLM or agent backend","topics":["AI Agents","Developer Tools"]},
+    {"rank":3,"owner":"google-gemini","repo":"demolab","url":"https://github.com/google-gemini/demolab","language":"JavaScript","stars":10150,"gained_today":882,
+     "description":"Skills, prompts, and scripts used to build and reproduce Gemini model demos.",
+     "analysis":"A collection of skills, prompts and scripts that let you rebuild Google's Gemini model demos yourself. It is useful for developers learning to build with Gemini or studying agent-skill patterns. Likely trending on interest in Gemini demos and agent skills.",
+     "llm_api":"required","llm_api_note":"Demos need a Gemini API key","topics":["Agent Skills & Plugins","LLM Infrastructure"]},
+    {"rank":4,"owner":"alibaba","repo":"open-code-review","url":"https://github.com/alibaba/open-code-review","language":"Go","stars":61249,"gained_today":455,
+     "description":"A hybrid code review tool combining deterministic pipelines with an LLM agent, with line-level comments.",
+     "analysis":"A Go code review tool that combines deterministic checks with an LLM agent and posts line-level review comments. It fits teams wanting automated PR review in CI. Trending on organic interest.",
+     "llm_api":"required","llm_api_note":"LLM agent does the review; BYO model/key","topics":["Code Intelligence","Developer Tools"]},
+    {"rank":5,"owner":"mlflow","repo":"mlflow","url":"https://github.com/mlflow/mlflow","language":"Python","stars":30284,"gained_today":95,
+     "description":"An open source AI engineering platform for debugging, evaluating, and monitoring agents, LLMs, and ML models.",
+     "analysis":"MLflow is an established open source platform for tracking experiments and for tracing, evaluating and monitoring ML models, LLMs and agents. It suits ML and AI teams needing observability and model lifecycle management. Trending on organic interest.",
+     "llm_api":"optional","llm_api_note":"Classic ML tracking works with no LLM","topics":["LLM Infrastructure","Science & ML"]}
+  ]
+}

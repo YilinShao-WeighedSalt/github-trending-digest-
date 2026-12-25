@@ -77,7 +77,8 @@
     "2026-12-17",
     "2026-12-19",
     "2026-12-21",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-25"
   ],
   "repos": [
     {
@@ -3628,22 +3629,28 @@
           "rank": 3,
           "stars": 53694,
           "gained": 764
+        },
+        {
+          "date": "2026-12-25",
+          "rank": 4,
+          "stars": 61249,
+          "gained": 455
         }
       ],
       "language": "Go",
       "lang_color": "#00ADD8",
-      "description": "A code review tool that combines deterministic pipelines with an LLM agent, providing line-level comments and multi-language rules.",
-      "analysis": "open-code-review is an AI-powered CLI from Alibaba that reads Git diffs and uses an LLM agent with tool-use to deliver line-level code review comments in multiple languages. In delegation mode it piggybacks on your existing coding agent (Claude Code, Cursor, Codex) with no additional API key. Trending because Alibaba published benchmark results claiming 2× higher precision than Claude Code's built-in review at roughly one-ninth the token cost. Developers and DevOps teams wanting structured automated PR reviews in GitHub Actions or GitLab CI will benefit most.",
-      "llm_api": "optional",
-      "llm_api_note": "Native mode needs a model endpoint; delegation mode uses host agent's existing key",
+      "description": "A hybrid code review tool combining deterministic pipelines with an LLM agent, with line-level comments.",
+      "analysis": "A Go code review tool that combines deterministic checks with an LLM agent and posts line-level review comments. It fits teams wanting automated PR review in CI. Trending on organic interest.",
+      "llm_api": "required",
+      "llm_api_note": "LLM agent does the review; BYO model/key",
       "topics": [
         "Code Intelligence",
         "Developer Tools"
       ],
       "first_seen": "2026-09-15",
-      "last_seen": "2026-11-17",
+      "last_seen": "2026-12-25",
       "best_rank": 1,
-      "latest_stars": 53694,
+      "latest_stars": 61249,
       "max_gained": 3290
     },
     {
@@ -6804,6 +6811,118 @@
       "best_rank": 4,
       "latest_stars": 8522,
       "max_gained": 851
+    },
+    {
+      "owner": "Thysrael",
+      "repo": "Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "appearances": [
+        {
+          "date": "2026-12-25",
+          "rank": 1,
+          "stars": 17965,
+          "gained": 1026
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "An AI-powered news radar that generates daily briefings in English and Chinese.",
+      "analysis": "Horizon collects news from many sources and uses an LLM to filter, summarize and publish bilingual (English/Chinese) daily briefings. It fits anyone who wants an automated personal news digest or a self-hosted briefing pipeline. Trending on organic interest.",
+      "llm_api": "required",
+      "llm_api_note": "Needs an LLM API key for summarization",
+      "topics": [
+        "Productivity & Research",
+        "AI Agents"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "best_rank": 1,
+      "latest_stars": 17965,
+      "max_gained": 1026
+    },
+    {
+      "owner": "ccch1mneyyy",
+      "repo": "dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "appearances": [
+        {
+          "date": "2026-12-25",
+          "rank": 2,
+          "stars": 77545,
+          "gained": 2386
+        }
+      ],
+      "language": "Dart",
+      "lang_color": "#00B4AB",
+      "description": "A mobile app that runs AI coding agents locally on a phone and can also remotely control a computer.",
+      "analysis": "A Dart/Flutter mobile app that runs AI coding agents on a phone and can remotely control a computer, so you can code with agents from anywhere. It suits developers who want mobile access to agent workflows. Trending on organic interest; the star count is unusually high and worth treating cautiously.",
+      "llm_api": "required",
+      "llm_api_note": "Coding agents need a hosted LLM or agent backend",
+      "topics": [
+        "AI Agents",
+        "Developer Tools"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "best_rank": 2,
+      "latest_stars": 77545,
+      "max_gained": 2386
+    },
+    {
+      "owner": "google-gemini",
+      "repo": "demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "appearances": [
+        {
+          "date": "2026-12-25",
+          "rank": 3,
+          "stars": 10150,
+          "gained": 882
+        }
+      ],
+      "language": "JavaScript",
+      "lang_color": "#f1e05a",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos.",
+      "analysis": "A collection of skills, prompts and scripts that let you rebuild Google's Gemini model demos yourself. It is useful for developers learning to build with Gemini or studying agent-skill patterns. Likely trending on interest in Gemini demos and agent skills.",
+      "llm_api": "required",
+      "llm_api_note": "Demos need a Gemini API key",
+      "topics": [
+        "Agent Skills & Plugins",
+        "LLM Infrastructure"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "best_rank": 3,
+      "latest_stars": 10150,
+      "max_gained": 882
+    },
+    {
+      "owner": "mlflow",
+      "repo": "mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "appearances": [
+        {
+          "date": "2026-12-25",
+          "rank": 5,
+          "stars": 30284,
+          "gained": 95
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "An open source AI engineering platform for debugging, evaluating, and monitoring agents, LLMs, and ML models.",
+      "analysis": "MLflow is an established open source platform for tracking experiments and for tracing, evaluating and monitoring ML models, LLMs and agents. It suits ML and AI teams needing observability and model lifecycle management. Trending on organic interest.",
+      "llm_api": "optional",
+      "llm_api_note": "Classic ML tracking works with no LLM",
+      "topics": [
+        "LLM Infrastructure",
+        "Science & ML"
+      ],
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "best_rank": 5,
+      "latest_stars": 30284,
+      "max_gained": 95
     }
   ]
 }
