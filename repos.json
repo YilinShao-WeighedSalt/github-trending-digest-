@@ -78,7 +78,8 @@
     "2026-12-19",
     "2026-12-21",
     "2026-12-23",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-27"
   ],
   "repos": [
     {
@@ -6822,23 +6823,29 @@
           "rank": 1,
           "stars": 17965,
           "gained": 1026
+        },
+        {
+          "date": "2026-12-27",
+          "rank": 1,
+          "stars": 20963,
+          "gained": 1578
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
       "description": "An AI-powered news radar that generates daily briefings in English and Chinese.",
-      "analysis": "Horizon collects news from many sources and uses an LLM to filter, summarize and publish bilingual (English/Chinese) daily briefings. It fits anyone who wants an automated personal news digest or a self-hosted briefing pipeline. Trending on organic interest.",
+      "analysis": "Horizon collects news from multiple sources and uses an LLM to filter, summarize and compile daily briefings in English and Chinese, cutting down manual feed-reading. Trending on organic interest, with AI-curated news digests a popular theme. Suited to researchers, developers and anyone who wants a self-hosted, automated daily news digest.",
       "llm_api": "required",
-      "llm_api_note": "Needs an LLM API key for summarization",
+      "llm_api_note": "LLM summarizes and ranks news; bring your own API key",
       "topics": [
         "Productivity & Research",
         "AI Agents"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-25",
+      "last_seen": "2026-12-27",
       "best_rank": 1,
-      "latest_stars": 17965,
-      "max_gained": 1026
+      "latest_stars": 20963,
+      "max_gained": 1578
     },
     {
       "owner": "ccch1mneyyy",
@@ -6923,6 +6930,117 @@
       "best_rank": 5,
       "latest_stars": 30284,
       "max_gained": 95
+    },
+    {
+      "owner": "0x0funky",
+      "repo": "agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "appearances": [
+        {
+          "date": "2026-12-27",
+          "rank": 2,
+          "stars": 8907,
+          "gained": 770
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "Agent skills that turn requests into 2D game art, including characters, moves, maps, and browser games.",
+      "analysis": "A set of agent skills that let a coding agent turn plain-language requests into 2D game assets such as characters, animations and maps, and into small browser games. Trending on organic interest, in line with the broader wave of agent skill packs. Fits indie developers and hobbyists who already use an AI coding agent.",
+      "llm_api": "required",
+      "llm_api_note": "Skills need a host coding agent (Claude Code, Codex, etc.)",
+      "topics": [
+        "Agent Skills & Plugins",
+        "Gaming & Engines"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "best_rank": 2,
+      "latest_stars": 8907,
+      "max_gained": 770
+    },
+    {
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "appearances": [
+        {
+          "date": "2026-12-27",
+          "rank": 3,
+          "stars": 126583,
+          "gained": 1925
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "A CLI that gives AI agents read and search access to sites like Twitter, Reddit, YouTube, and GitHub.",
+      "analysis": "Agent-Reach is a CLI that gives AI agents read and search access to internet platforms such as Twitter, Reddit, YouTube and GitHub, without wiring up separate scrapers or APIs for each. Trending on organic interest, with agent web-access tooling in high demand. Useful to anyone building or running AI agents that need live web and social data.",
+      "llm_api": "required",
+      "llm_api_note": "Built to be driven by an AI agent; pair with any agent client",
+      "topics": [
+        "AI Agents",
+        "MCP & Integrations"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "best_rank": 3,
+      "latest_stars": 126583,
+      "max_gained": 1925
+    },
+    {
+      "owner": "sergebulaev",
+      "repo": "linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "appearances": [
+        {
+          "date": "2026-12-27",
+          "rank": 4,
+          "stars": 7997,
+          "gained": 679
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "Claude and Codex skills for writing LinkedIn posts, drafting comments, analyzing feeds, and planning posting schedules.",
+      "analysis": "A collection of Claude and Codex skills that help write LinkedIn posts, draft comments, analyze feeds and plan posting schedules. Trending on organic interest, as ready-made skills for professional workflows spread. Aimed at marketers, founders and creators who already use Claude Code or Codex.",
+      "llm_api": "required",
+      "llm_api_note": "Skills for Claude/Codex; needs the host agent",
+      "topics": [
+        "Agent Skills & Plugins",
+        "Productivity & Research"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "best_rank": 4,
+      "latest_stars": 7997,
+      "max_gained": 679
+    },
+    {
+      "owner": "google",
+      "repo": "or-tools",
+      "url": "https://github.com/google/or-tools",
+      "appearances": [
+        {
+          "date": "2026-12-27",
+          "rank": 5,
+          "stars": 15922,
+          "gained": 645
+        }
+      ],
+      "language": "C++",
+      "lang_color": "#f34b7d",
+      "description": "Google's operations research tools.",
+      "analysis": "OR-Tools is Google's open-source suite for combinatorial optimization, covering constraint programming, linear programming, routing and scheduling, with C++, Python, Java and .NET interfaces. Trending on organic interest. Used by engineers and researchers solving logistics, scheduling and planning problems.",
+      "llm_api": "none",
+      "topics": [
+        "Systems & Libraries",
+        "Science & ML"
+      ],
+      "first_seen": "2026-12-27",
+      "last_seen": "2026-12-27",
+      "best_rank": 5,
+      "latest_stars": 15922,
+      "max_gained": 645
     }
   ]
 }
