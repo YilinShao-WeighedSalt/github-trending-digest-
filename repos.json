@@ -79,7 +79,8 @@
     "2026-12-21",
     "2026-12-23",
     "2026-12-25",
-    "2026-12-27"
+    "2026-12-27",
+    "2026-12-29"
   ],
   "repos": [
     {
@@ -6269,23 +6270,29 @@
           "rank": 1,
           "stars": 15901,
           "gained": 1689
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 2,
+          "stars": 30292,
+          "gained": 2514
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "An autonomous hacking agent for red team work.",
-      "analysis": "Decepticon is an autonomous red team agent that runs multi-step attack chains—reconnaissance, exploitation, privilege escalation, and lateral movement—against operator-approved targets in an isolated Kali Linux sandbox. Unlike simple scanners, it deploys 16 specialist agents organized by kill-chain phase, with findings persisted in a Neo4j knowledge graph and results accessible via a terminal CLI or MCP server. It likely trended due to its impressive XBOW benchmark result (102/104) and the simultaneous release of its Python SDK and MCP server for Claude Code and Codex integration. Security researchers and authorized penetration testers who need AI-driven attack automation with flexible model routing—including local Ollama as a fallback—are its primary audience.",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "analysis": "An autonomous LLM-driven agent that carries out red-team style offensive security tasks. Trending on organic interest, likely helped by the broader hype around autonomous security agents. Aimed at authorized penetration testers and red teams; it should only be used against systems you have permission to test.",
       "llm_api": "required",
-      "llm_api_note": "BYO key (OpenAI/Anthropic/etc.); local Ollama supported via tier-based fallback",
+      "llm_api_note": "Agent loop driven by an LLM API key",
       "topics": [
         "AI Agents",
         "Security & Privacy"
       ],
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
       "best_rank": 1,
-      "latest_stars": 15901,
-      "max_gained": 1689
+      "latest_stars": 30292,
+      "max_gained": 2514
     },
     {
       "owner": "hindsightai",
@@ -6829,22 +6836,28 @@
           "rank": 1,
           "stars": 20963,
           "gained": 1578
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 3,
+          "stars": 23709,
+          "gained": 1223
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "An AI-powered news radar that generates daily briefings in English and Chinese.",
-      "analysis": "Horizon collects news from multiple sources and uses an LLM to filter, summarize and compile daily briefings in English and Chinese, cutting down manual feed-reading. Trending on organic interest, with AI-curated news digests a popular theme. Suited to researchers, developers and anyone who wants a self-hosted, automated daily news digest.",
+      "description": "A personal AI news aggregator that filters out noise and surfaces the most relevant stories.",
+      "analysis": "A personal news aggregator that pulls from many sources and uses AI to score and filter items so only relevant stories surface. Trending on organic interest. Fits researchers, developers and anyone who wants a self-run daily briefing instead of doomscrolling feeds.",
       "llm_api": "required",
-      "llm_api_note": "LLM summarizes and ranks news; bring your own API key",
+      "llm_api_note": "LLM scores and summarizes items; BYO key",
       "topics": [
         "Productivity & Research",
         "AI Agents"
       ],
       "first_seen": "2026-12-25",
-      "last_seen": "2026-12-27",
+      "last_seen": "2026-12-29",
       "best_rank": 1,
-      "latest_stars": 20963,
+      "latest_stars": 23709,
       "max_gained": 1578
     },
     {
@@ -6941,23 +6954,30 @@
           "rank": 2,
           "stars": 8907,
           "gained": 770
+        },
+        {
+          "date": "2026-12-29",
+          "rank": 1,
+          "stars": 12915,
+          "gained": 2028
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "Agent skills that turn requests into 2D game art, including characters, moves, maps, and browser games.",
-      "analysis": "A set of agent skills that let a coding agent turn plain-language requests into 2D game assets such as characters, animations and maps, and into small browser games. Trending on organic interest, in line with the broader wave of agent skill packs. Fits indie developers and hobbyists who already use an AI coding agent.",
+      "description": "Agent skills that generate 2D game art, including characters, animations, maps, and browser-playable games.",
+      "analysis": "A set of agent skills that lets a coding agent produce 2D game assets: characters, sprite animations, maps and even small browser-playable games. It likely trended on the wave of agent-skill packs and AI-assisted indie game development. Suited to indie devs and game-jam builders who already work with a coding agent.",
       "llm_api": "required",
-      "llm_api_note": "Skills need a host coding agent (Claude Code, Codex, etc.)",
+      "llm_api_note": "Skills for coding agents — needs a host agent/LLM",
       "topics": [
         "Agent Skills & Plugins",
-        "Gaming & Engines"
+        "Gaming & Engines",
+        "Design"
       ],
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-27",
-      "best_rank": 2,
-      "latest_stars": 8907,
-      "max_gained": 770
+      "last_seen": "2026-12-29",
+      "best_rank": 1,
+      "latest_stars": 12915,
+      "max_gained": 2028
     },
     {
       "owner": "Panniantong",
@@ -7041,6 +7061,62 @@
       "best_rank": 5,
       "latest_stars": 15922,
       "max_gained": 645
+    },
+    {
+      "owner": "thisnick",
+      "repo": "agent-wechat",
+      "url": "https://github.com/thisnick/agent-wechat",
+      "appearances": [
+        {
+          "date": "2026-12-29",
+          "rank": 4,
+          "stars": 5091,
+          "gained": 1875
+        }
+      ],
+      "language": "Rust",
+      "lang_color": "#dea584",
+      "description": "An open-source WeChat client alternative with desktop, CLI, API, and AI agent (OpenClaw) support.",
+      "analysis": "An open-source WeChat client with desktop, CLI and API interfaces that also exposes WeChat to AI agents via OpenClaw. Likely trending as people look to wire personal agents into messaging apps. Useful for developers automating chat workflows or building bots; the core client works without an LLM.",
+      "llm_api": "optional",
+      "llm_api_note": "Client/CLI/API work standalone; agent is a bonus",
+      "topics": [
+        "AI Agents",
+        "Developer Tools"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "best_rank": 4,
+      "latest_stars": 5091,
+      "max_gained": 1875
+    },
+    {
+      "owner": "shinyobjectz",
+      "repo": "raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "appearances": [
+        {
+          "date": "2026-12-29",
+          "rank": 5,
+          "stars": 7701,
+          "gained": 222
+        }
+      ],
+      "language": "TypeScript",
+      "lang_color": "#3178c6",
+      "description": "A Render Anything Engine that generates videos, motion graphics, 3D, and games from AI prompts, rendered on the user's GPU.",
+      "analysis": "A prompt-driven engine that generates videos, motion graphics, 3D scenes and games, rendering locally on the user's GPU. Trending on organic interest amid the surge in AI creative tooling. Fits creators and developers wanting generative media pipelines with local rendering.",
+      "llm_api": "required",
+      "llm_api_note": "Prompts need an LLM; rendering is local",
+      "topics": [
+        "Video & Media",
+        "Gaming & Engines"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "best_rank": 5,
+      "latest_stars": 7701,
+      "max_gained": 222
     }
   ]
 }
