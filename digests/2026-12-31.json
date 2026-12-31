@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "title": "GitHub Trending Top 5",
+  "repos": [
+    {"rank":1,"owner":"mattpocock","repo":"skills","url":"https://github.com/mattpocock/skills","language":"Shell","stars":363557,"gained_today":1482,
+     "description":"Engineering skills drawn from the author's personal .agents directory.",
+     "analysis":"A collection of reusable agent skills for software engineering, taken from the author's own .agents directory, that coding agents can load to follow better workflows. Trending on organic interest, helped by the author's large following and the broader agent-skills ecosystem trend. Fits developers who use Claude Code or similar coding agents and want proven skill files to copy or adapt.",
+     "llm_api":"required","llm_api_note":"Skills for coding agents — needs a host agent like Claude Code","topics":["Agent Skills & Plugins","Developer Tools"]},
+    {"rank":2,"owner":"0x0funky","repo":"agent-sprite-forge","url":"https://github.com/0x0funky/agent-sprite-forge","language":"Python","stars":15902,"gained_today":1251,
+     "description":"Agent skills that generate 2D game art, including characters, moves, maps, and browser-playable games.",
+     "analysis":"Agent skills that let a coding agent produce 2D game assets: characters, animations, maps and even browser-playable games. It likely trends on the hype around agent skills and AI-generated game art. Suited to indie developers and hobbyists prototyping games with an AI agent.",
+     "llm_api":"required","llm_api_note":"Skills need a host agent and image generation","topics":["Agent Skills & Plugins","Gaming & Engines","Design"]},
+    {"rank":3,"owner":"opendatalab","repo":"MinerU","url":"https://github.com/opendatalab/MinerU","language":"Python","stars":90537,"gained_today":971,
+     "description":"Converts complex documents like PDFs and Office files into markdown or JSON for LLM workflows.",
+     "analysis":"Turns messy PDFs and Office documents into clean markdown or JSON, preserving layout, tables and formulas, so the output can feed LLM and RAG pipelines. Trending on organic interest, as document parsing remains a core need for RAG. Used by data engineers and AI developers preparing corpora; the parsing models run locally.",
+     "llm_api":"none","llm_api_note":"Self-run parsing models; no hosted API needed","topics":["Documents & Data","RAG & Memory"]},
+    {"rank":4,"owner":"KeygraphHQ","repo":"shannon","url":"https://github.com/KeygraphHQ/shannon","language":"TypeScript","stars":55978,"gained_today":178,
+     "description":"An AI pentester that analyzes source code and runs real exploits to verify vulnerabilities in web apps and APIs.",
+     "analysis":"An autonomous AI pentester that reads a web app's source code, then attempts real exploits to confirm which vulnerabilities are actually exploitable. Trending on organic interest amid growing demand for AI-driven security testing. Meant for security teams and developers testing their own apps; use only on systems you are authorized to test.",
+     "llm_api":"required","llm_api_note":"Agent runs on an LLM API key","topics":["Security & Privacy","AI Agents"]},
+    {"rank":5,"owner":"soxoj","repo":"maigret","url":"https://github.com/soxoj/maigret","language":"Python","stars":42889,"gained_today":134,
+     "description":"Builds a profile of a person from their username across about 30,000 websites.",
+     "analysis":"An OSINT tool that checks a username across roughly 30,000 sites and compiles a profile from the accounts it finds. Trending on organic interest. Used by investigators, security researchers and journalists for authorized open-source intelligence work.",
+     "llm_api":"none","topics":["Security & Privacy","Productivity & Research"]}
+  ]
+}

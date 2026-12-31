@@ -80,7 +80,8 @@
     "2026-12-23",
     "2026-12-25",
     "2026-12-27",
-    "2026-12-29"
+    "2026-12-29",
+    "2026-12-31"
   ],
   "repos": [
     {
@@ -2123,22 +2124,28 @@
           "rank": 5,
           "stars": 353019,
           "gained": 1170
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 1,
+          "stars": 363557,
+          "gained": 1482
         }
       ],
       "language": "Shell",
       "lang_color": "#89e051",
-      "description": "A set of skills for engineers, taken from the author's own .agents directory.",
-      "analysis": "A curated set of agent skills for engineers, pulled from the author's own .agents directory, covering everyday software-engineering workflows. Likely trending thanks to the author's large developer following and the ongoing agent-skills hype. Best for developers using AI coding agents who want proven, opinionated skill definitions.",
+      "description": "Engineering skills drawn from the author's personal .agents directory.",
+      "analysis": "A collection of reusable agent skills for software engineering, taken from the author's own .agents directory, that coding agents can load to follow better workflows. Trending on organic interest, helped by the author's large following and the broader agent-skills ecosystem trend. Fits developers who use Claude Code or similar coding agents and want proven skill files to copy or adapt.",
       "llm_api": "required",
-      "llm_api_note": "Agent skills — need a host coding agent",
+      "llm_api_note": "Skills for coding agents — needs a host agent like Claude Code",
       "topics": [
         "Agent Skills & Plugins",
         "Developer Tools"
       ],
       "first_seen": "2026-08-21",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-31",
       "best_rank": 1,
-      "latest_stars": 353019,
+      "latest_stars": 363557,
       "max_gained": 3368
     },
     {
@@ -6960,23 +6967,29 @@
           "rank": 1,
           "stars": 12915,
           "gained": 2028
+        },
+        {
+          "date": "2026-12-31",
+          "rank": 2,
+          "stars": 15902,
+          "gained": 1251
         }
       ],
       "language": "Python",
       "lang_color": "#3572A5",
-      "description": "Agent skills that generate 2D game art, including characters, animations, maps, and browser-playable games.",
-      "analysis": "A set of agent skills that lets a coding agent produce 2D game assets: characters, sprite animations, maps and even small browser-playable games. It likely trended on the wave of agent-skill packs and AI-assisted indie game development. Suited to indie devs and game-jam builders who already work with a coding agent.",
+      "description": "Agent skills that generate 2D game art, including characters, moves, maps, and browser-playable games.",
+      "analysis": "Agent skills that let a coding agent produce 2D game assets: characters, animations, maps and even browser-playable games. It likely trends on the hype around agent skills and AI-generated game art. Suited to indie developers and hobbyists prototyping games with an AI agent.",
       "llm_api": "required",
-      "llm_api_note": "Skills for coding agents — needs a host agent/LLM",
+      "llm_api_note": "Skills need a host agent and image generation",
       "topics": [
         "Agent Skills & Plugins",
         "Gaming & Engines",
         "Design"
       ],
       "first_seen": "2026-12-27",
-      "last_seen": "2026-12-29",
+      "last_seen": "2026-12-31",
       "best_rank": 1,
-      "latest_stars": 12915,
+      "latest_stars": 15902,
       "max_gained": 2028
     },
     {
@@ -7117,6 +7130,89 @@
       "best_rank": 5,
       "latest_stars": 7701,
       "max_gained": 222
+    },
+    {
+      "owner": "opendatalab",
+      "repo": "MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "appearances": [
+        {
+          "date": "2026-12-31",
+          "rank": 3,
+          "stars": 90537,
+          "gained": 971
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "Converts complex documents like PDFs and Office files into markdown or JSON for LLM workflows.",
+      "analysis": "Turns messy PDFs and Office documents into clean markdown or JSON, preserving layout, tables and formulas, so the output can feed LLM and RAG pipelines. Trending on organic interest, as document parsing remains a core need for RAG. Used by data engineers and AI developers preparing corpora; the parsing models run locally.",
+      "llm_api": "none",
+      "llm_api_note": "Self-run parsing models; no hosted API needed",
+      "topics": [
+        "Documents & Data",
+        "RAG & Memory"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "best_rank": 3,
+      "latest_stars": 90537,
+      "max_gained": 971
+    },
+    {
+      "owner": "KeygraphHQ",
+      "repo": "shannon",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "appearances": [
+        {
+          "date": "2026-12-31",
+          "rank": 4,
+          "stars": 55978,
+          "gained": 178
+        }
+      ],
+      "language": "TypeScript",
+      "lang_color": "#3178c6",
+      "description": "An AI pentester that analyzes source code and runs real exploits to verify vulnerabilities in web apps and APIs.",
+      "analysis": "An autonomous AI pentester that reads a web app's source code, then attempts real exploits to confirm which vulnerabilities are actually exploitable. Trending on organic interest amid growing demand for AI-driven security testing. Meant for security teams and developers testing their own apps; use only on systems you are authorized to test.",
+      "llm_api": "required",
+      "llm_api_note": "Agent runs on an LLM API key",
+      "topics": [
+        "Security & Privacy",
+        "AI Agents"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "best_rank": 4,
+      "latest_stars": 55978,
+      "max_gained": 178
+    },
+    {
+      "owner": "soxoj",
+      "repo": "maigret",
+      "url": "https://github.com/soxoj/maigret",
+      "appearances": [
+        {
+          "date": "2026-12-31",
+          "rank": 5,
+          "stars": 42889,
+          "gained": 134
+        }
+      ],
+      "language": "Python",
+      "lang_color": "#3572A5",
+      "description": "Builds a profile of a person from their username across about 30,000 websites.",
+      "analysis": "An OSINT tool that checks a username across roughly 30,000 sites and compiles a profile from the accounts it finds. Trending on organic interest. Used by investigators, security researchers and journalists for authorized open-source intelligence work.",
+      "llm_api": "none",
+      "topics": [
+        "Security & Privacy",
+        "Productivity & Research"
+      ],
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "best_rank": 5,
+      "latest_stars": 42889,
+      "max_gained": 134
     }
   ]
 }
