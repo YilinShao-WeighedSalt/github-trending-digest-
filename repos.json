@@ -81,7 +81,8 @@
     "2026-12-25",
     "2026-12-27",
     "2026-12-29",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "repos": [
     {
@@ -2130,22 +2131,28 @@
           "rank": 1,
           "stars": 363557,
           "gained": 1482
+        },
+        {
+          "date": "2027-01-01",
+          "rank": 2,
+          "stars": 364741,
+          "gained": 1052
         }
       ],
       "language": "Shell",
       "lang_color": "#89e051",
-      "description": "Engineering skills drawn from the author's personal .agents directory.",
-      "analysis": "A collection of reusable agent skills for software engineering, taken from the author's own .agents directory, that coding agents can load to follow better workflows. Trending on organic interest, helped by the author's large following and the broader agent-skills ecosystem trend. Fits developers who use Claude Code or similar coding agents and want proven skill files to copy or adapt.",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "analysis": "A collection of agent skills pulled from the author's personal .agents directory, meant to give coding agents reusable engineering workflows. It keeps trending on the wave of interest in agent skills and the author's large following. Fits developers using Claude Code or similar coding agents who want ready-made skills.",
       "llm_api": "required",
       "llm_api_note": "Skills for coding agents — needs a host agent like Claude Code",
       "topics": [
         "Agent Skills & Plugins",
-        "Developer Tools"
+        "AI Agents"
       ],
       "first_seen": "2026-08-21",
-      "last_seen": "2026-12-31",
+      "last_seen": "2027-01-01",
       "best_rank": 1,
-      "latest_stars": 363557,
+      "latest_stars": 364741,
       "max_gained": 3368
     },
     {
@@ -7213,6 +7220,117 @@
       "best_rank": 5,
       "latest_stars": 42889,
       "max_gained": 134
+    },
+    {
+      "owner": "physicsdolphin",
+      "repo": "nv-uefi-unlocker",
+      "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "appearances": [
+        {
+          "date": "2027-01-01",
+          "rank": 1,
+          "stars": 9443,
+          "gained": 1568
+        }
+      ],
+      "language": "Rust",
+      "lang_color": "#dea584",
+      "description": "A UEFI pre-driver tool for unlocking NVIDIA GPUs on Windows, Linux, Hackintosh, and other EFI-bootable systems.",
+      "analysis": "A Rust UEFI pre-driver that runs before the OS boots to unlock features on NVIDIA GPUs, working across Windows, Linux and Hackintosh setups. Trending on organic interest, likely driven by the appeal of low-level GPU unlocking. Best for hardware tinkerers and enthusiasts comfortable with EFI boot tooling; use with care as firmware-level changes carry risk.",
+      "llm_api": "none",
+      "topics": [
+        "Systems & Libraries",
+        "Developer Tools"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "best_rank": 1,
+      "latest_stars": 9443,
+      "max_gained": 1568
+    },
+    {
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "appearances": [
+        {
+          "date": "2027-01-01",
+          "rank": 3,
+          "stars": 228288,
+          "gained": 912
+        }
+      ],
+      "language": "TypeScript",
+      "lang_color": "#3178c6",
+      "description": "A knowledge infrastructure that connects AI agents to the web and to a larger library of information.",
+      "analysis": "Firecrawl turns websites into clean, LLM-ready data through scraping, crawling and search APIs, so agents can read the web. Trending on organic interest, consistent with steady demand for agent web-access tooling. Suits AI developers building RAG pipelines and agents who need reliable web content extraction.",
+      "llm_api": "optional",
+      "llm_api_note": "Scraping/crawling works without an LLM; AI extraction is a bonus",
+      "topics": [
+        "RAG & Memory",
+        "MCP & Integrations"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "best_rank": 3,
+      "latest_stars": 228288,
+      "max_gained": 912
+    },
+    {
+      "owner": "t8y2",
+      "repo": "motty",
+      "url": "https://github.com/t8y2/motty",
+      "appearances": [
+        {
+          "date": "2027-01-01",
+          "rank": 4,
+          "stars": 6878,
+          "gained": 160
+        }
+      ],
+      "language": "Go",
+      "lang_color": "#00ADD8",
+      "description": "A native desktop app combining SSH, SFTP, port forwarding, VNC/RDP, an AI assistant, and MCP, which can also run in a browser via Docker.",
+      "analysis": "An all-in-one remote-access client bundling SSH, SFTP, port forwarding and VNC/RDP, with a built-in AI assistant and MCP support. It can also run in a browser through Docker. Trending on organic interest; appeals to sysadmins and developers who want a single tool for managing remote machines.",
+      "llm_api": "optional",
+      "llm_api_note": "Core SSH/SFTP tools work without AI; assistant is a bonus",
+      "topics": [
+        "Developer Tools",
+        "MCP & Integrations"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "best_rank": 4,
+      "latest_stars": 6878,
+      "max_gained": 160
+    },
+    {
+      "owner": "AlexsJones",
+      "repo": "llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "appearances": [
+        {
+          "date": "2027-01-01",
+          "rank": 5,
+          "stars": 42448,
+          "gained": 37
+        }
+      ],
+      "language": "Rust",
+      "lang_color": "#dea584",
+      "description": "A tool that finds which of hundreds of models and providers will run on your hardware, with one command.",
+      "analysis": "A Rust command-line tool that checks your hardware and tells you which of hundreds of LLMs will run on it. Trending on organic interest, reflecting the ongoing push toward running models locally. Useful for anyone choosing local models for Ollama, llama.cpp or similar setups.",
+      "llm_api": "none",
+      "llm_api_note": "Hardware-fit checker; needs no LLM or API key",
+      "topics": [
+        "LLM Infrastructure",
+        "Developer Tools"
+      ],
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "best_rank": 5,
+      "latest_stars": 42448,
+      "max_gained": 37
     }
   ]
 }
